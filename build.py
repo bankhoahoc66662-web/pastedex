@@ -9,8 +9,10 @@ Where things live:
 
 Run:  python3 build.py   (then open "Mở trang web Pastedex.command" to preview)
 
-Add a page in every language, or the build stops and says what is missing.
-To add a language, copy content/en.py and content/articles/en, translate
+Pages from content/<lang>.py need every language, or the build stops and says
+what is missing. An article can be in any of the languages: it is published in
+those it has. Images for articles go in assets/articles/ and are written as
+<img src="{assets}articles/name.jpg">. To add a language, copy content/en.py and content/articles/en, translate
 them, and add the file name to LANGUAGES below.
 """
 import email.utils
@@ -204,14 +206,20 @@ def asset_version(name):
 
 
 class Page:
-    def __init__(self, site, lang, key, path, section):
+    def __init__(self, site, lang, key, path, section, langs=None):
         self.site, self.lang, self.key, self.path, self.section = site, lang, key, path, section
         self.root = "../" * (lang["prefix"] + path).count("/")
+        # The languages this page exists in (an article may not be in all of them).
+        self.langs = langs or site["langs"]
 
     def link(self, path, lang=None):
         """Relative link to a page, so the site works on any host and locally."""
         lang = lang or self.lang
         return (self.root + lang["prefix"] + path) or "./"
+
+    def path_in(self, lang):
+        """This page in another language, or its section (or home) page if it has none."""
+        return self.path if lang in self.langs else PAGES.get(self.section or "home", "")
 
     def asset(self, name):
         return f"{self.root}assets/{name}"
@@ -235,7 +243,8 @@ class Page:
         contact = (f'<a href="mailto:{CONTACT}">{CONTACT}</a>' if CONTACT
                    else f'<a href="{self.link(PAGES["help"])}">{esc(self.lang["ui"]["nav"]["help"])}</a>')
         values = {"price": PRICE_USD, "version": latest["version"], "owner": OWNER, "contact": contact,
-                  "min_os": latest["min_os"].split(".")[0], "dmg": DOWNLOAD, "releases": RELEASES}
+                  "min_os": latest["min_os"].split(".")[0], "dmg": DOWNLOAD, "releases": RELEASES,
+                  "assets": self.root + "assets/"}
         # {link_download}, {link_help_auto_paste}, ...: links to every page, usable in any text.
         values.update({f"link_{k}": self.link(path) for k, path in PAGES.items()})
         values.update({f"link_{k.replace('/', '_').replace('-', '_')}": self.link(k + "/")
@@ -247,14 +256,14 @@ class Page:
 
 def head(page, title, description, jsonld, noindex=False):
     t = page.lang
-    langs = page.site["langs"]
+    langs = page.langs
     alternates = "".join(
         f'\n  <link rel="alternate" hreflang="{l["hreflang"]}" href="{page.url(lang=l)}">' for l in langs)
     alternates += f'\n  <link rel="alternate" hreflang="x-default" href="{page.url(lang=langs[0])}">'
     scripts = "".join(
         f'\n  <script type="application/ld+json">{json.dumps(item, ensure_ascii=False)}</script>' for item in jsonld)
     redirect = ""
-    if page.key == "home" and page.lang is langs[0]:
+    if page.key == "home" and page.lang is page.site["langs"][0]:
         # First visit to the English home page: go to the visitor's language.
         rules = " ".join(
             f"if (l.indexOf('{l['hreflang'].split('-')[0]}') === 0) return location.replace('{l['prefix']}');"
@@ -303,7 +312,7 @@ def header(page):
         current = ' aria-current="page"' if page.section == key or page.key == key else ""
         items.append(f'<a href="{page.link(PAGES[key])}"{current}>{esc(ui["nav"][key])}</a>')
     languages = "".join(
-        f'<li><a href="{page.link(page.path, l)}" hreflang="{l["hreflang"]}" lang="{l["html_lang"]}" '
+        f'<li><a href="{page.link(page.path_in(l), l)}" hreflang="{l["hreflang"]}" lang="{l["html_lang"]}" '
         f'data-lang="{l["file"]}"{" aria-current=\"true\"" if l is t else ""}>{esc(l["label"])}</a></li>'
         for l in page.site["langs"])
     return f"""<a class="skip" href="#main">{esc(ui['skip'])}</a>
@@ -339,7 +348,7 @@ def footer(page):
             links.append(f'<li><a href="{href}">{esc(ui["footer_links"][key])}</a></li>')
         columns.append(f'<div><h2>{esc(title)}</h2><ul>{"".join(links)}</ul></div>')
     languages = " · ".join(
-        f'<a href="{page.link(page.path, l)}" hreflang="{l["hreflang"]}" lang="{l["html_lang"]}" data-lang="{l["file"]}">{esc(l["label"])}</a>'
+        f'<a href="{page.link(page.path_in(l), l)}" hreflang="{l["hreflang"]}" lang="{l["html_lang"]}" data-lang="{l["file"]}">{esc(l["label"])}</a>'
         for l in page.site["langs"])
     mail = f'<p><a href="mailto:{CONTACT}">{icon("mail")}{CONTACT}</a></p>' if CONTACT else ""
     return f"""<footer class="site-footer">
@@ -880,11 +889,11 @@ def main():
     for lang in langs[1:]:
         problems += compare_keys(langs[0], lang, lang["file"])
     articles = {lang["file"]: load_articles(lang) for lang in langs}
-    base_keys = set(articles[langs[0]["file"]])
-    for lang in langs[1:]:
-        keys = set(articles[lang["file"]])
-        problems += [f"{lang['file']}: article {k} is missing" for k in sorted(base_keys - keys)]
-        problems += [f"{lang['file']}: article {k} has no English version" for k in sorted(keys - base_keys)]
+    all_keys = set().union(*(set(a) for a in articles.values()))
+    for key in sorted(all_keys):
+        sections = {articles[l["file"]][key]["section"] for l in langs if key in articles[l["file"]]}
+        if sections - {None, "help", "guides"}:
+            problems.append(f"article {key}: put it in content/articles/<lang>/help/ or guides/")
     if problems:
         sys.exit("Content problems:\n  " + "\n  ".join(problems))
 
@@ -899,26 +908,27 @@ def main():
         for lang in langs:
             page = Page(site, lang, key, path, key if key in ("help", "guides") else None)
             outputs[lang["prefix"] + path + "index.html"] = RENDERERS[key](page)
-        sitemap.append((path, releases[0]["date"].isoformat()))
-    for key in sorted(base_keys):
+        sitemap.append((path, releases[0]["date"].isoformat(), langs))
+    for key in sorted(all_keys):
         path = key + "/"
-        for lang in langs:
+        found = [l for l in langs if key in articles[l["file"]]]
+        for lang in found:
             article = articles[lang["file"]][key]
-            page = Page(site, lang, key, path, article["section"])
+            page = Page(site, lang, key, path, article["section"], found)
             outputs[lang["prefix"] + path + "index.html"] = render_article(page, article)
-        sitemap.append((path, max(articles[l["file"]][key]["updated"] for l in langs)))
+        sitemap.append((path, max(articles[l["file"]][key]["updated"] for l in found), found))
     for old, new in REDIRECTS.items():
         for lang in langs:
             outputs[lang["prefix"] + old] = render_redirect(SITE + lang["prefix"] + new)
     outputs["404.html"] = render_404(site)
 
     urls = []
-    for path, lastmod in sitemap:
+    for path, lastmod, found in sitemap:
         alternates = "".join(
             f'\n    <xhtml:link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE + l["prefix"] + path}"/>'
-            for l in langs)
-        alternates += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE + path}"/>'
-        for lang in langs:
+            for l in found)
+        alternates += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE + found[0]["prefix"] + path}"/>'
+        for lang in found:
             urls.append(f"  <url>\n    <loc>{SITE + lang['prefix'] + path}</loc>\n    <lastmod>{lastmod}</lastmod>{alternates}\n  </url>")
     outputs["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

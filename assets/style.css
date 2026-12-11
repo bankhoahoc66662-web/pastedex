@@ -358,6 +358,7 @@ ol.numbered li { margin-bottom: 8px; }
 .prose li::marker { color: var(--muted); }
 .prose strong { color: var(--heading); }
 .prose code { font: .88em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface-2); padding: .15em .4em; border-radius: 6px; }
+.prose img { display: block; max-width: 100%; height: auto; margin: 6px 0; border-radius: 14px; border: 1px solid var(--line); }
 .prose .table-wrap { margin: 0 0 22px; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
 .prose th, .prose td { text-align: left; padding: 11px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
