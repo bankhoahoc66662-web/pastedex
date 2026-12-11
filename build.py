@@ -12,6 +12,8 @@ SITE = "https://bankhoahoc66662-web.github.io/pastedex/"  # change to https://pa
 DOWNLOAD = "https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.zip"
 PRICE_USD = "6.99"
 YEAR = "2026"
+OWNER = "Lâm Dũng"
+SUPPORT_EMAIL = "sjeudung@gmail.com"
 
 ICONS = {
     "keyboard": '<rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/>',
@@ -88,6 +90,8 @@ LANGS = [
             ("Can I use one license on several Macs?", "Yes, on all the Macs you use yourself."),
         ],
         "footer_rights": "All rights reserved.",
+        "made_by": "Pastedex is made by Lâm Dũng, an independent developer in Hanoi, Vietnam.",
+        "support": "Support",
         "privacy": "Privacy",
         "privacy_doc": {
             "title": "Privacy Policy",
@@ -97,7 +101,7 @@ LANGS = [
                 ("What goes online", "Pastedex connects to the internet only to check for and download updates. That request contains the app version and your macOS version, like any other app update check."),
                 ("No account, no tracking", "Pastedex has no account and no analytics. This website does not use cookies or trackers."),
                 ("License keys", "If you buy Pastedex, your license key contains the name it was issued to. The key is checked on your Mac and is not sent anywhere."),
-                ("Contact", "Questions about privacy? Contact us using the details on this website."),
+                ("Contact", "Questions about privacy? Email us at " + SUPPORT_EMAIL + "."),
             ],
         },
     },
@@ -157,6 +161,8 @@ LANGS = [
             ("Một mã bản quyền dùng được trên mấy máy?", "Dùng được trên tất cả máy Mac mà chính bạn sử dụng."),
         ],
         "footer_rights": "Bảo lưu mọi quyền.",
+        "made_by": "Pastedex được phát triển bởi Lâm Dũng, nhà phát triển độc lập tại Hà Nội, Việt Nam.",
+        "support": "Hỗ trợ",
         "privacy": "Quyền riêng tư",
         "privacy_doc": {
             "title": "Chính sách quyền riêng tư",
@@ -166,7 +172,7 @@ LANGS = [
                 ("Những gì được gửi qua mạng", "Pastedex chỉ kết nối Internet để kiểm tra và tải bản cập nhật. Yêu cầu đó chứa phiên bản app và phiên bản macOS, như mọi lần kiểm tra cập nhật của các app khác."),
                 ("Không tài khoản, không theo dõi", "Pastedex không có tài khoản và không thu thập số liệu sử dụng. Trang web này không dùng cookie hay công cụ theo dõi."),
                 ("Mã bản quyền", "Khi bạn mua Pastedex, mã bản quyền chứa tên người được cấp. Mã được kiểm tra ngay trên máy Mac và không gửi đi đâu."),
-                ("Liên hệ", "Có câu hỏi về quyền riêng tư? Hãy liên hệ với chúng tôi qua thông tin trên trang web này."),
+                ("Liên hệ", "Có câu hỏi về quyền riêng tư? Hãy gửi email tới " + SUPPORT_EMAIL + "."),
             ],
         },
     },
@@ -226,6 +232,8 @@ LANGS = [
             ("一个许可证可以在几台 Mac 上使用？", "可以在你自己使用的所有 Mac 上使用。"),
         ],
         "footer_rights": "保留所有权利。",
+        "made_by": "Pastedex 由越南河内的独立开发者 Lâm Dũng 开发。",
+        "support": "支持",
         "privacy": "隐私",
         "privacy_doc": {
             "title": "隐私政策",
@@ -235,7 +243,7 @@ LANGS = [
                 ("哪些内容会联网", "Pastedex 只在检查和下载更新时连接互联网。该请求包含应用版本和 macOS 版本，与其他应用检查更新相同。"),
                 ("无账户，无跟踪", "Pastedex 没有账户，也不收集使用数据。本网站不使用 Cookie 或跟踪工具。"),
                 ("许可证密钥", "购买 Pastedex 后，许可证密钥中包含授权对象的名称。密钥在你的 Mac 上验证，不会发送到任何地方。"),
-                ("联系我们", "对隐私有疑问？请通过本网站上的联系方式与我们联系。"),
+                ("联系我们", "对隐私有疑问？请发送电子邮件至 " + SUPPORT_EMAIL + "。"),
             ],
         },
     },
@@ -265,6 +273,7 @@ def head(lang, root, title, description, page):
             "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication",
             "description": lang["description"], "url": page_url(lang), "inLanguage": lang["code"],
             "offers": {"@type": "Offer", "price": PRICE_USD, "priceCurrency": "USD"},
+            "author": {"@type": "Person", "name": OWNER, "email": SUPPORT_EMAIL},
         }, ensure_ascii=False)
         jsonld = f'\n  <script type="application/ld+json">{jsonld}</script>'
     return f"""<!DOCTYPE html>
@@ -321,8 +330,11 @@ def header(lang, root, page):
 def footer(lang, root):
     return f"""<footer>
     <div class="wrap">
-      <span>© {YEAR} Pastedex. {lang['footer_rights']}</span>
-      <span class="sp"><a href="{root}{lang['dir'] + '/' if lang['dir'] else ''}privacy.html">{lang['privacy']}</a></span>
+      <div>
+        <div>{esc(lang['made_by'])}</div>
+        <div>© {YEAR} {OWNER}. {lang['footer_rights']}</div>
+      </div>
+      <span class="sp"><a href="mailto:{SUPPORT_EMAIL}">{lang['support']}</a><a href="{root}{lang['dir'] + '/' if lang['dir'] else ''}privacy.html">{lang['privacy']}</a></span>
     </div>
   </footer>"""
 
