@@ -9,7 +9,7 @@ import json
 import os
 
 SITE = "https://bankhoahoc66662-web.github.io/pastedex/"  # change to https://pastedex.com/ once the domain points here
-DOWNLOAD = "https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.zip"
+DOWNLOAD = "https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg"
 PRICE_USD = "6.99"
 YEAR = "2026"
 OWNER = "Lâm Dũng"
@@ -66,8 +66,8 @@ LANGS = [
         ],
         "steps_title": "Up and running in a minute",
         "steps": [
-            ("Download", "Download <b>Pastedex.zip</b> and open it."),
-            ("Install", "Drag <b>Pastedex</b> into your <b>Applications</b> folder."),
+            ("Download", "Download <b>Pastedex.dmg</b> and open it."),
+            ("Install", "In the window that opens, drag <b>Pastedex</b> onto the <b>Applications</b> folder."),
             ("Open", "Open Pastedex. The first time, go to <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>."),
             ("Copy &amp; paste", "Copy as usual. Press <kbd>⇧⌘C</kbd> to bring anything back."),
         ],
@@ -137,8 +137,8 @@ LANGS = [
         ],
         "steps_title": "Cài đặt trong một phút",
         "steps": [
-            ("Tải về", "Tải file <b>Pastedex.zip</b> và mở ra."),
-            ("Cài đặt", "Kéo <b>Pastedex</b> vào thư mục <b>Ứng dụng</b>."),
+            ("Tải về", "Tải file <b>Pastedex.dmg</b> và bấm đúp để mở."),
+            ("Cài đặt", "Trong cửa sổ hiện ra, kéo <b>Pastedex</b> thả vào thư mục <b>Applications</b>."),
             ("Mở app", "Mở Pastedex. Lần đầu, vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b> và bấm <b>Vẫn mở</b>."),
             ("Sao chép &amp; dán", "Sao chép như bình thường. Nhấn <kbd>⇧⌘C</kbd> để lấy lại bất cứ thứ gì."),
         ],
@@ -208,8 +208,8 @@ LANGS = [
         ],
         "steps_title": "一分钟即可上手",
         "steps": [
-            ("下载", "下载 <b>Pastedex.zip</b> 并打开。"),
-            ("安装", "把 <b>Pastedex</b> 拖到 <b>应用程序</b> 文件夹。"),
+            ("下载", "下载 <b>Pastedex.dmg</b> 并打开。"),
+            ("安装", "在弹出的窗口中，把 <b>Pastedex</b> 拖到 <b>Applications</b> 文件夹。"),
             ("打开", "打开 Pastedex。首次打开时，前往 <b>系统设置 → 隐私与安全性</b>，点击 <b>仍要打开</b>。"),
             ("复制与粘贴", "照常复制。按 <kbd>⇧⌘C</kbd> 即可找回任何内容。"),
         ],
