@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://bankhoahoc66662-web.github.io/pastedex/sitemap.xml

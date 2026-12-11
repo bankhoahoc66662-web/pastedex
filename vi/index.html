@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pastedex — Trình quản lý bảng nhớ tạm cho Mac</title>
-  <meta name="description" content="Pastedex lưu lại mọi thứ bạn sao chép trên Mac. Tìm, ghim và dán lại chữ, đường link hay hình ảnh chỉ trong một giây. Dùng thử miễn phí 14 ngày.">
+  <title>Pastedex — Trình quản lý bảng nhớ tạm (clipboard) cho Mac</title>
+  <meta name="description" content="Pastedex lưu lại mọi thứ bạn sao chép trên Mac. Tìm, ghim và dán lại chữ, đường link hay hình ảnh chỉ trong một giây. Riêng tư, nhanh, gọn nhẹ. Dùng thử miễn phí 14 ngày.">
   <link rel="canonical" href="https://bankhoahoc66662-web.github.io/pastedex/vi/">
   <link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/">
   <link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/">
@@ -13,121 +13,140 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#1b2a5c">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Pastedex">
-  <meta property="og:title" content="Pastedex — Trình quản lý bảng nhớ tạm cho Mac">
-  <meta property="og:description" content="Pastedex lưu lại mọi thứ bạn sao chép trên Mac. Tìm, ghim và dán lại chữ, đường link hay hình ảnh chỉ trong một giây. Dùng thử miễn phí 14 ngày.">
+  <meta property="og:title" content="Pastedex — Trình quản lý bảng nhớ tạm (clipboard) cho Mac">
+  <meta property="og:description" content="Pastedex lưu lại mọi thứ bạn sao chép trên Mac. Tìm, ghim và dán lại chữ, đường link hay hình ảnh chỉ trong một giây. Riêng tư, nhanh, gọn nhẹ. Dùng thử miễn phí 14 ngày.">
   <meta property="og:url" content="https://bankhoahoc66662-web.github.io/pastedex/vi/">
   <meta property="og:image" content="https://bankhoahoc66662-web.github.io/pastedex/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="vi_VN">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pastedex", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "description": "Pastedex lưu lại mọi thứ bạn sao chép trên Mac. Tìm, ghim và dán lại chữ, đường link hay hình ảnh chỉ trong một giây. Dùng thử miễn phí 14 ngày.", "url": "https://bankhoahoc66662-web.github.io/pastedex/vi/", "inLanguage": "vi", "offers": {"@type": "Offer", "price": "6.99", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Lâm Dũng", "email": "sjeudung@gmail.com"}}</script>
+  <link rel="stylesheet" href="../assets/style.css?v=b8049be5c7">
+  <script src="../assets/site.js?v=a65bd6c234" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Pastedex", "url": "https://bankhoahoc66662-web.github.io/pastedex/vi/", "inLanguage": "vi"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pastedex", "description": "Pastedex lưu lại mọi thứ bạn sao chép trên Mac. Tìm, ghim và dán lại chữ, đường link hay hình ảnh chỉ trong một giây. Riêng tư, nhanh, gọn nhẹ. Dùng thử miễn phí 14 ngày.", "url": "https://bankhoahoc66662-web.github.io/pastedex/vi/", "image": "https://bankhoahoc66662-web.github.io/pastedex/assets/icon.svg", "inLanguage": "vi", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.1.2", "downloadUrl": "https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg", "datePublished": "2026-12-11", "offers": {"@type": "Offer", "price": "6.99", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Lâm Dũng"}}</script>
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="#"><img src="../assets/icon.svg" alt="" width="34" height="34"><span>Paste<span class="dex">dex</span></span></a>
-      <nav class="links">
-        <a href="#features" class="hide-sm">Tính năng</a>
-        <a href="#pricing">Giá</a>
-        <a href="#faq" class="hide-sm">Hỏi đáp</a>
-        <a href="https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg" class="keep">Tải về</a>
+  <a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../vi/"><img src="../assets/icon.svg" alt="" width="32" height="32"><span>Paste<span class="dex">dex</span></span></a>
+      <nav class="nav" id="nav" aria-label="Menu">
+        <a href="../vi/features/">Tính năng</a><a href="../vi/pricing/">Giá</a><a href="../vi/help/">Trợ giúp</a><a href="../vi/guides/">Mẹo hay</a>
+        <a class="btn primary sm nav-cta" href="../vi/download/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Tải về</a>
       </nav>
-      <label class="lang">
-        <select aria-label="Language" onchange="try{localStorage.setItem('pdx-lang',this.selectedOptions[0].dataset.lang)}catch(e){};location.href=this.value">
-        <option value="../" data-lang="en">English</option>
-        <option value="../vi/" data-lang="vi" selected>Tiếng Việt</option>
-        <option value="../zh/" data-lang="zh">简体中文</option>
-        </select>
-      </label>
+      <details class="lang-menu">
+        <summary aria-label="Ngôn ngữ"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span>VI</span><svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul>
+      </details>
+      <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon shut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
   </header>
-
-  <main>
+  <main id="main">
     <section class="hero">
-      <div class="wrap">
-        <div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
           <span class="eyebrow">Quản lý bảng nhớ tạm cho Mac</span>
           <h1>Mọi thứ bạn đã sao chép, chỉ cách một phím bấm.</h1>
-          <p class="lead">Pastedex ghi nhớ chữ, đường link và hình ảnh bạn sao chép trên Mac, để bạn tìm và dán lại chỉ trong một giây.</p>
+          <p class="lead">Pastedex ghi nhớ chữ, đường link và hình ảnh bạn sao chép trên Mac, để bạn tìm và dán lại chỉ trong một giây mà không cần rời bàn phím.</p>
           <div class="cta">
-            <a class="btn primary" href="https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Tải bản dùng thử</a>
-            <a class="btn ghost" href="#pricing">$6.99 · trả một lần</a>
+            <a class="btn primary lg" href="../vi/download/?start"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Tải bản dùng thử</a>
+            <a class="btn ghost lg" href="../vi/pricing/">$6.99 · trả một lần</a>
           </div>
-          <p class="meta">macOS 14 trở lên · Chip Apple và Intel · Dùng thử 14 ngày, không cần tài khoản</p>
+          <ul class="checks"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>macOS 14 trở lên</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Chip Apple và Intel</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Dùng thử 14 ngày, không cần tài khoản</span></li></ul>
         </div>
-        <div class="mock" aria-hidden="true"><div class="search"><b>Pastedex</b>Gõ để tìm…</div><div class="card sel"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#ffd76a,#f5a623)"></span><span>Ghi chú</span><span class=k>⌘1</span><span class="t">2 phút trước</span></div><div class="c">Việc cần làm khi ra mắt
+        <div class="hero-art"><div class="mock" aria-hidden="true"><div class="m-bar"><span></span><span></span><span></span></div><div class="m-search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Gõ để tìm…</span><kbd>⇧⌘C</kbd></div><div class="m-card sel"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#ffd76a,#f5a623)"></span><span>Ghi chú</span><span class="m-key">⌘1</span><span class="m-when">2 phút trước</span></div><div class="m-text">Việc cần làm khi ra mắt
 • Nội dung trang web
 • Ảnh chụp màn hình
-• Trang bảng giá</div></div><div class="card"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#5ee1f5,#2f86f0)"></span><span>Trình duyệt</span><span class=k>⌘2</span><span class="t">5 phút trước</span></div><div class="c">https://pastedex.com/download</div></div><div class="card"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#ff8fb1,#e0457b)"></span><span>Thiết kế</span><span class=k>⌘3</span><span class="t">1 giờ trước</span></div><div class="img"></div></div><div class="card"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#7cc3ff,#3d6df2)"></span><span>Thư</span><span class="t">Đã ghim</span><svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><div class="c">Cảm ơn anh/chị đã liên hệ! Em sẽ phản hồi trong vòng 24 giờ.</div></div></div>
+• Trang bảng giá</div></div><div class="m-card"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#5ee1f5,#2f86f0)"></span><span>Safari</span><span class="m-key">⌘2</span><span class="m-when">5 phút trước</span></div><div class="m-text">https://bankhoahoc66662-web.github.io/pastedex/vi/</div></div><div class="m-card"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#ff8fb1,#e0457b)"></span><span>Xem trước</span><span class="m-key">⌘3</span><span class="m-when">1 giờ trước</span></div><div class="m-img"></div></div><div class="m-card"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#7cc3ff,#3d6df2)"></span><span>Mail</span><span class="m-key">⌘R</span><span class="m-when">Đã ghim</span><svg class="icon pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><div class="m-text">Cảm ơn anh/chị đã liên hệ! Em sẽ phản hồi trong vòng 24 giờ.</div></div></div></div>
       </div>
     </section>
 
-    <section id="features">
+    <section class="section">
       <div class="wrap">
-        <div class="head"><h2>Làm việc nhanh hơn mỗi ngày</h2><p>Nhanh, riêng tư và không làm phiền cho tới khi bạn cần.</p></div>
-        <div class="grid">
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></div><h3>Mở ngay lập tức</h3><p>Nhấn <kbd>⇧⌘C</kbd> ở bất cứ đâu để mở lịch sử. Gõ để tìm, nhấn <kbd>Enter</kbd> để dán.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><h3>Ghim những thứ quan trọng</h3><p>Giữ địa chỉ, đoạn văn mẫu, câu trả lời hay dùng ở trên cùng và dán nhanh bằng <kbd>⌘1</kbd>–<kbd>⌘9</kbd>.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg></div><h3>Chữ, link và hình ảnh</h3><p>Mỗi mục là một thẻ rõ ràng: biểu tượng ứng dụng nguồn, thời gian sao chép và tối đa 5 dòng nội dung.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Riêng tư tuyệt đối</h3><p>Lịch sử chỉ nằm trên máy Mac của bạn. Không tài khoản, không đám mây, không theo dõi. Mật khẩu từ trình quản lý mật khẩu có thể được che hoặc bỏ qua.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></div><h3>Dán thẳng vào chỗ đang gõ</h3><p>Bật tự động dán, nội dung sẽ đi thẳng vào ứng dụng bạn đang gõ.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div><h3>Nói ngôn ngữ của bạn</h3><p>Có hơn 40 ngôn ngữ, gồm tiếng Việt, tiếng Anh và tiếng Trung.</p></div>
+        <div class="section-head"><h2>Sinh ra cho cách bạn làm việc</h2><p>Nhanh, riêng tư và không làm phiền cho tới khi bạn cần.</p></div>
+        <div class="cards"><article class="card feature"><div class="tile tone-0"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></div><h3>Mở ngay lập tức</h3><p>Nhấn <kbd>⇧⌘C</kbd> ở bất cứ đâu để mở lịch sử. Gõ vài chữ, nhấn <kbd>Return</kbd> là xong.</p></article><article class="card feature"><div class="tile tone-1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></div><h3>Gõ tới đâu, tìm tới đó</h3><p>Tìm chính xác, gần đúng hoặc theo biểu thức chính quy, chữ khớp được tô sáng. Tìm được cả chữ nằm trong ảnh chụp màn hình.</p></article><article class="card feature"><div class="tile tone-2"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><h3>Ghim thứ quan trọng</h3><p>Giữ địa chỉ, đoạn văn mẫu, câu trả lời hay dùng ở trên cùng, mỗi mục có phím tắt riêng.</p></article><article class="card feature"><div class="tile tone-3"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg></div><h3>Chữ, link, hình ảnh và tệp</h3><p>Mỗi mục cho biết sao chép từ ứng dụng nào, lúc nào, và xem trước đầy đủ chỉ bằng một phím.</p></article><article class="card feature"><div class="tile tone-0"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Riêng tư tuyệt đối</h3><p>Lịch sử không bao giờ rời khỏi máy Mac của bạn. Không tài khoản, không đám mây, không theo dõi.</p></article><article class="card feature"><div class="tile tone-1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></div><h3>Dán thẳng vào chỗ đang gõ</h3><p>Bật tự động dán, mục bạn chọn đi thẳng vào ứng dụng đang dùng, giữ hoặc bỏ định dạng tùy ý.</p></article></div>
+        <p class="center more"><a class="link-arrow" href="../vi/features/">Xem tất cả tính năng<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="wrap">
+        <div class="section-head"><h2>Sao chép một lần. Tìm lại bất cứ lúc nào.</h2><p>Không cần học gì mới. Pastedex lặng lẽ làm việc trên thanh menu.</p></div>
+        <ol class="steps"><li class="step"><span class="num">1</span><h3>Sao chép như bình thường</h3><p>Nhấn <kbd>⌘C</kbd> trong bất kỳ ứng dụng nào. Pastedex tự động lưu lại từng mục.</p></li><li class="step"><span class="num">2</span><h3>Mở và tìm</h3><p>Nhấn <kbd>⇧⌘C</kbd> rồi gõ vài chữ của thứ bạn cần.</p></li><li class="step"><span class="num">3</span><h3>Dùng ngay</h3><p>Nhấn <kbd>Return</kbd> là sẵn sàng để dán, hoặc bật tự động dán để nội dung vào thẳng chỗ bạn đang gõ.</p></li></ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="privacy-panel">
+          <div class="privacy-copy">
+            <div class="tile tone-0 big"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+            <h2>Bảng nhớ tạm của bạn là chuyện riêng của bạn</h2>
+            <p>Mật khẩu, tin nhắn, dữ liệu khách hàng: những gì bạn sao chép là của riêng bạn. Pastedex giữ tất cả trên máy Mac và không bao giờ gửi đi đâu.</p>
+            <a class="link-arrow light" href="../vi/privacy/">Đọc chính sách quyền riêng tư<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <ul class="checks col privacy-points"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Chỉ lưu trên máy Mac: không tài khoản, không đồng bộ, không đám mây</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Chữ trong ảnh được đọc ngay trên máy, không qua máy chủ nào</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Bỏ qua, che hoặc tự xóa mật khẩu từ trình quản lý mật khẩu</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Loại trừ ứng dụng tùy chọn, hoặc tạm dừng chỉ với một cú bấm</span></li></ul>
         </div>
       </div>
     </section>
 
-    <section class="soft" id="install">
-      <div class="wrap">
-        <div class="head"><h2>Cài đặt trong một phút</h2></div>
-        <div class="steps">
-        <div class="step"><h3>Tải về</h3><p>Tải file <b>Pastedex.dmg</b> và bấm đúp để mở.</p></div>
-        <div class="step"><h3>Cài đặt</h3><p>Trong cửa sổ hiện ra, kéo <b>Pastedex</b> thả vào thư mục <b>Applications</b>.</p></div>
-        <div class="step"><h3>Mở app</h3><p>Mở Pastedex. Lần đầu, vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b> và bấm <b>Vẫn mở</b>.</p></div>
-        <div class="step"><h3>Sao chép &amp; dán</h3><p>Sao chép như bình thường. Nhấn <kbd>⇧⌘C</kbd> để lấy lại bất cứ thứ gì.</p></div>
+    <section class="section soft">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow">Giá</span>
+          <h2 class="h2">Một mức giá. Đủ mọi tính năng.</h2>
+          <p class="lead small">Dùng thử Pastedex miễn phí 14 ngày. Nếu thấy đáng, mua một lần với giá $6.99 (khoảng 179.000₫). Không thuê bao.</p>
+          <a class="link-arrow" href="../vi/pricing/">Xem chi tiết giá<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="card plan">
+          <div class="price-line"><span class="amount">$6.99</span><span class="once">trả một lần</span></div>
+          <p class="local">≈ 179.000₫</p>
+          <ul class="checks col"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Đầy đủ mọi tính năng, không giới hạn</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Dùng trên tất cả máy Mac của bạn</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Cập nhật miễn phí cho phiên bản 1</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Dùng thử 14 ngày, không cần tài khoản</span></li></ul>
+          <a class="btn primary block" href="../vi/download/?start"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Tải bản dùng thử</a>
         </div>
       </div>
     </section>
 
-    <section id="pricing">
-      <div class="wrap">
-        <div class="head"><h2>Giá đơn giản</h2><p>Dùng thử đầy đủ tính năng 14 ngày. Thích thì mua một lần, dùng mãi.</p></div>
-        <div class="price-card">
-          <div class="name">Pastedex</div>
-          <div class="amount">$6.99</div>
-          <div class="local">≈ 179.000₫</div>
-          <div class="once">trả một lần</div>
-          <ul><li>Đầy đủ mọi tính năng</li><li>Dùng trên tất cả máy Mac của bạn</li><li>Cập nhật miễn phí cho phiên bản 1</li><li>Dùng thử 14 ngày, không cần tài khoản</li></ul>
-          <a class="btn primary" aria-disabled="true" role="link">Mua ngay — sắp mở bán</a>
-          <a class="btn ghost" href="https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Tải bản dùng thử</a>
-          <p class="note">Giá tính bằng đô la Mỹ, số tiền Việt Nam đồng chỉ để tham khảo. Có thể cộng thêm thuế tuỳ nơi.</p>
-        </div>
+    <section class="section">
+      <div class="wrap narrow">
+        <div class="section-head"><h2>Hỏi &amp; đáp</h2></div>
+        <div class="faq"><details class="qa"><summary>Pastedex chạy trên những máy Mac nào?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">Mọi máy Mac chạy macOS 14 trở lên, dùng chip Apple (M1 trở đi) hoặc chip Intel.</div></details><details class="qa"><summary>Hết 14 ngày dùng thử thì sao?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">Sau 14 ngày, Pastedex sẽ yêu cầu mã bản quyền. Lịch sử và cài đặt của bạn vẫn được giữ nguyên, nhập mã xong là mọi thứ trở lại như cũ.</div></details><details class="qa"><summary>Một mã bản quyền dùng được trên mấy máy?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">Trên tất cả máy Mac mà chính bạn sử dụng. Nhập cùng một mã trên từng máy.</div></details><details class="qa"><summary>Pastedex có gửi nội dung bảng nhớ tạm đi đâu không?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật, và lần kiểm tra đó không chứa bất cứ thứ gì bạn đã sao chép.</div></details></div>
+        <p class="center more"><a class="link-arrow" href="../vi/faq/">Xem thêm câu hỏi<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       </div>
     </section>
 
-    <section class="soft" id="faq">
+    <section class="cta-band">
       <div class="wrap">
-        <div class="head"><h2>Hỏi & đáp</h2></div>
-        <div class="faq">
-        <details><summary>Hết 14 ngày dùng thử thì sao?</summary><p>Pastedex vẫn giữ lịch sử của bạn, nhưng cần mã bản quyền để mở. Nhập mã trong Thiết lập → Cài đặt chung là dùng lại được ngay.</p></details>
-        <details><summary>Pastedex có gửi nội dung clipboard đi đâu không?</summary><p>Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật.</p></details>
-        <details><summary>Máy Mac nào dùng được?</summary><p>Mọi máy Mac chạy macOS 14 Sonoma trở lên, chip Apple hoặc Intel.</p></details>
-        <details><summary>Vì sao lần đầu mở macOS bắt xác nhận?</summary><p>Pastedex chưa được Apple công chứng, nên macOS yêu cầu bạn xác nhận một lần trong Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Vẫn mở.</p></details>
-        <details><summary>Một mã bản quyền dùng được trên mấy máy?</summary><p>Dùng được trên tất cả máy Mac mà chính bạn sử dụng.</p></details>
+        <div>
+          <h2>Dùng thử Pastedex miễn phí 14 ngày</h2>
+          <p>Không cần tài khoản, không cần thẻ. Tải về, sao chép như bình thường và xem bạn tiết kiệm được bao nhiêu thời gian.</p>
+        </div>
+        <div class="cta">
+          <a class="btn light lg" href="../vi/download/?start"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Tải bản dùng thử</a>
+          <a class="btn outline-light lg" href="../vi/pricing/">$6.99 · trả một lần</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer>
+  <footer class="site-footer">
     <div class="wrap">
-      <div>
-        <div>Pastedex được phát triển bởi Lâm Dũng, nhà phát triển độc lập tại Hà Nội, Việt Nam.</div>
-        <div>© 2026 Lâm Dũng. Bảo lưu mọi quyền.</div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../vi/"><img src="../assets/icon.svg" alt="" width="32" height="32"><span>Paste<span class="dex">dex</span></span></a>
+          <p>Pastedex được phát triển bởi Lâm Dũng, nhà phát triển độc lập tại Hà Nội, Việt Nam.</p>
+          
+        </div>
+        <div><h2>Sản phẩm</h2><ul><li><a href="../vi/features/">Tính năng</a></li><li><a href="../vi/pricing/">Giá</a></li><li><a href="../vi/download/">Tải về</a></li><li><a href="../vi/changelog/">Có gì mới</a></li></ul></div><div><h2>Tài nguyên</h2><ul><li><a href="../vi/help/">Trung tâm trợ giúp</a></li><li><a href="../vi/guides/">Mẹo hay</a></li><li><a href="../vi/faq/">Hỏi đáp</a></li><li><a href="https://github.com/bankhoahoc66662-web/pastedex/releases">Tất cả phiên bản</a></li></ul></div><div><h2>Pastedex</h2><ul><li><a href="../vi/about/">Giới thiệu</a></li><li><a href="../vi/privacy/">Quyền riêng tư</a></li><li><a href="../vi/help/">Liên hệ hỗ trợ</a></li></ul></div>
       </div>
-      <span class="sp"><a href="mailto:sjeudung@gmail.com">Hỗ trợ</a><a href="../vi/privacy.html">Quyền riêng tư</a></span>
+      <div class="footer-bottom">
+        <span>© 2026 Lâm Dũng. Bảo lưu mọi quyền.</span>
+        <span class="footer-langs"><a href="../" hreflang="en" lang="en" data-lang="en">English</a> · <a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a> · <a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></span>
+      </div>
     </div>
   </footer>
 </body>

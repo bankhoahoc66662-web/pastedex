@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pastedex — Clipboard Manager for Mac</title>
-  <meta name="description" content="Pastedex keeps everything you copy on your Mac. Search, pin and paste any text, link or image in a second. Try it free for 14 days.">
+  <meta name="description" content="Pastedex keeps everything you copy on your Mac. Search, pin and paste any text, link or image in a second. Private, fast and native. Try it free for 14 days.">
   <link rel="canonical" href="https://bankhoahoc66662-web.github.io/pastedex/">
   <link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/">
   <link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/">
@@ -13,130 +13,141 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#1b2a5c">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Pastedex">
   <meta property="og:title" content="Pastedex — Clipboard Manager for Mac">
-  <meta property="og:description" content="Pastedex keeps everything you copy on your Mac. Search, pin and paste any text, link or image in a second. Try it free for 14 days.">
+  <meta property="og:description" content="Pastedex keeps everything you copy on your Mac. Search, pin and paste any text, link or image in a second. Private, fast and native. Try it free for 14 days.">
   <meta property="og:url" content="https://bankhoahoc66662-web.github.io/pastedex/">
   <meta property="og:image" content="https://bankhoahoc66662-web.github.io/pastedex/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="assets/style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pastedex", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "description": "Pastedex keeps everything you copy on your Mac. Search, pin and paste any text, link or image in a second. Try it free for 14 days.", "url": "https://bankhoahoc66662-web.github.io/pastedex/", "inLanguage": "en", "offers": {"@type": "Offer", "price": "6.99", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Lâm Dũng", "email": "sjeudung@gmail.com"}}</script>
+  <link rel="stylesheet" href="assets/style.css?v=b8049be5c7">
+  <script src="assets/site.js?v=a65bd6c234" defer></script>
+  <script>(function () { var s; try { s = localStorage.getItem('pdx-lang'); } catch (e) {} if (s) return; var l = (navigator.language || '').toLowerCase(); if (l.indexOf('vi') === 0) return location.replace('vi/'); if (l.indexOf('zh') === 0) return location.replace('zh/'); })();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Pastedex", "url": "https://bankhoahoc66662-web.github.io/pastedex/", "inLanguage": "en"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pastedex", "description": "Pastedex keeps everything you copy on your Mac. Search, pin and paste any text, link or image in a second. Private, fast and native. Try it free for 14 days.", "url": "https://bankhoahoc66662-web.github.io/pastedex/", "image": "https://bankhoahoc66662-web.github.io/pastedex/assets/icon.svg", "inLanguage": "en", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.1.2", "downloadUrl": "https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg", "datePublished": "2026-12-11", "offers": {"@type": "Offer", "price": "6.99", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Lâm Dũng"}}</script>
 </head>
 <body>
-  <script>
-    (function () {
-      var saved; try { saved = localStorage.getItem('pdx-lang'); } catch (e) {}
-      if (saved) return;
-      var l = (navigator.language || '').toLowerCase();
-      if (l.indexOf('vi') === 0) location.replace('vi/');
-      else if (l.indexOf('zh') === 0) location.replace('zh/');
-    })();
-  </script>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="#"><img src="assets/icon.svg" alt="" width="34" height="34"><span>Paste<span class="dex">dex</span></span></a>
-      <nav class="links">
-        <a href="#features" class="hide-sm">Features</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq" class="hide-sm">FAQ</a>
-        <a href="https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg" class="keep">Download</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="32" height="32"><span>Paste<span class="dex">dex</span></span></a>
+      <nav class="nav" id="nav" aria-label="Menu">
+        <a href="features/">Features</a><a href="pricing/">Pricing</a><a href="help/">Help</a><a href="guides/">Guides</a>
+        <a class="btn primary sm nav-cta" href="download/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</a>
       </nav>
-      <label class="lang">
-        <select aria-label="Language" onchange="try{localStorage.setItem('pdx-lang',this.selectedOptions[0].dataset.lang)}catch(e){};location.href=this.value">
-        <option value="" data-lang="en" selected>English</option>
-        <option value="vi/" data-lang="vi">Tiếng Việt</option>
-        <option value="zh/" data-lang="zh">简体中文</option>
-        </select>
-      </label>
+      <details class="lang-menu">
+        <summary aria-label="Language"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span>EN</span><svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul><li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul>
+      </details>
+      <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon shut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
   </header>
-
-  <main>
+  <main id="main">
     <section class="hero">
-      <div class="wrap">
-        <div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
           <span class="eyebrow">Clipboard manager for Mac</span>
           <h1>Everything you copy, one keystroke away.</h1>
-          <p class="lead">Pastedex remembers the text, links and images you copy on your Mac, so you can find and paste them again in a second.</p>
+          <p class="lead">Pastedex remembers the text, links and images you copy on your Mac, so you can find them and paste them again in a second, without leaving the keyboard.</p>
           <div class="cta">
-            <a class="btn primary" href="https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download free trial</a>
-            <a class="btn ghost" href="#pricing">$6.99 · one-time</a>
+            <a class="btn primary lg" href="download/?start"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download free trial</a>
+            <a class="btn ghost lg" href="pricing/">$6.99 · pay once</a>
           </div>
-          <p class="meta">macOS 14 or later · Apple silicon & Intel · 14 days free, no account needed</p>
+          <ul class="checks"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>macOS 14 or later</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Apple silicon and Intel</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>14 days free, no account</span></li></ul>
         </div>
-        <div class="mock" aria-hidden="true"><div class="search"><b>Pastedex</b>Type to search…</div><div class="card sel"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#ffd76a,#f5a623)"></span><span>Notes</span><span class=k>⌘1</span><span class="t">2 min ago</span></div><div class="c">Launch checklist
+        <div class="hero-art"><div class="mock" aria-hidden="true"><div class="m-bar"><span></span><span></span><span></span></div><div class="m-search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Type to search…</span><kbd>⇧⌘C</kbd></div><div class="m-card sel"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#ffd76a,#f5a623)"></span><span>Notes</span><span class="m-key">⌘1</span><span class="m-when">2 min ago</span></div><div class="m-text">Launch checklist
 • Website copy
 • Screenshots
-• Pricing page</div></div><div class="card"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#5ee1f5,#2f86f0)"></span><span>Browser</span><span class=k>⌘2</span><span class="t">5 min ago</span></div><div class="c">https://pastedex.com/download</div></div><div class="card"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#ff8fb1,#e0457b)"></span><span>Design</span><span class=k>⌘3</span><span class="t">1 hour ago</span></div><div class="img"></div></div><div class="card"><div class="h"><span class="ic" style="background:linear-gradient(135deg,#7cc3ff,#3d6df2)"></span><span>Mail</span><span class="t">Pinned</span><svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><div class="c">Thanks for reaching out! I&#x27;ll get back to you within 24 hours.</div></div></div>
+• Pricing page</div></div><div class="m-card"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#5ee1f5,#2f86f0)"></span><span>Safari</span><span class="m-key">⌘2</span><span class="m-when">5 min ago</span></div><div class="m-text">https://bankhoahoc66662-web.github.io/pastedex/</div></div><div class="m-card"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#ff8fb1,#e0457b)"></span><span>Preview</span><span class="m-key">⌘3</span><span class="m-when">1 hour ago</span></div><div class="m-img"></div></div><div class="m-card"><div class="m-meta"><span class="m-app" style="background:linear-gradient(135deg,#7cc3ff,#3d6df2)"></span><span>Mail</span><span class="m-key">⌘R</span><span class="m-when">Pinned</span><svg class="icon pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><div class="m-text">Thanks for reaching out! I&#x27;ll get back to you within 24 hours.</div></div></div></div>
       </div>
     </section>
 
-    <section id="features">
+    <section class="section">
       <div class="wrap">
-        <div class="head"><h2>Made for the way you work</h2><p>Fast, private and out of your way until you need it.</p></div>
-        <div class="grid">
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></div><h3>Opens instantly</h3><p>Press <kbd>⇧⌘C</kbd> anywhere to open your history. Type to search, press <kbd>Enter</kbd> to paste.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><h3>Pin what matters</h3><p>Keep addresses, snippets and replies at the top and paste them with <kbd>⌘1</kbd>–<kbd>⌘9</kbd>.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg></div><h3>Text, links and images</h3><p>Each item is a clear card showing the app it came from, when you copied it and up to five lines of content.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Private by design</h3><p>Your history stays on your Mac. No account, no cloud, no tracking. Passwords from password managers can be masked or skipped.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></div><h3>Pastes where you type</h3><p>Turn on auto-paste and the item goes straight into the app you are typing in.</p></div>
-        <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div><h3>Speaks your language</h3><p>Available in more than 40 languages, including English, Vietnamese and Chinese.</p></div>
+        <div class="section-head"><h2>Made for the way you work</h2><p>Fast, private and out of your way until you need it.</p></div>
+        <div class="cards"><article class="card feature"><div class="tile tone-0"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></div><h3>Opens instantly</h3><p>Press <kbd>⇧⌘C</kbd> anywhere to open your history. Type a few letters, press <kbd>Return</kbd>, done.</p></article><article class="card feature"><div class="tile tone-1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></div><h3>Finds it as you type</h3><p>Exact, fuzzy or regular-expression search with highlighted matches. Even the text inside screenshots is searchable.</p></article><article class="card feature"><div class="tile tone-2"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3H7l3-3-1-6zM12 12v9"/></svg></div><h3>Pin what matters</h3><p>Keep addresses, snippets and replies at the top, each with its own keyboard shortcut.</p></article><article class="card feature"><div class="tile tone-3"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg></div><h3>Text, links, images and files</h3><p>Every item shows the app it came from and when you copied it, with a full preview one key away.</p></article><article class="card feature"><div class="tile tone-0"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Private by design</h3><p>Your history never leaves your Mac. No account, no cloud, no tracking.</p></article><article class="card feature"><div class="tile tone-1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></div><h3>Pastes where you type</h3><p>Turn on auto-paste and your pick goes straight into the app you are using, with or without formatting.</p></article></div>
+        <p class="center more"><a class="link-arrow" href="features/">See all features<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="wrap">
+        <div class="section-head"><h2>Copy once. Find it any time.</h2><p>Nothing new to learn. Pastedex works quietly in the menu bar.</p></div>
+        <ol class="steps"><li class="step"><span class="num">1</span><h3>Copy as usual</h3><p>Press <kbd>⌘C</kbd> in any app. Pastedex keeps every item for you automatically.</p></li><li class="step"><span class="num">2</span><h3>Open and search</h3><p>Press <kbd>⇧⌘C</kbd> and type a few letters of what you are looking for.</p></li><li class="step"><span class="num">3</span><h3>Use it</h3><p>Press <kbd>Return</kbd> and it is ready to paste, or turn on auto-paste and it lands right where you were typing.</p></li></ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="privacy-panel">
+          <div class="privacy-copy">
+            <div class="tile tone-0 big"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+            <h2>Your clipboard is nobody else&#x27;s business</h2>
+            <p>Passwords, messages, client data: what you copy is personal. Pastedex keeps all of it on your Mac and never sends it anywhere.</p>
+            <a class="link-arrow light" href="privacy/">Read the privacy policy<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <ul class="checks col privacy-points"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Stored only on your Mac: no account, no sync, no cloud</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Text in images is read on your Mac, not on a server</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Skip, mask or auto-delete passwords from password managers</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Ignore the apps you choose, or pause with one click</span></li></ul>
         </div>
       </div>
     </section>
 
-    <section class="soft" id="install">
-      <div class="wrap">
-        <div class="head"><h2>Up and running in a minute</h2></div>
-        <div class="steps">
-        <div class="step"><h3>Download</h3><p>Download <b>Pastedex.dmg</b> and open it.</p></div>
-        <div class="step"><h3>Install</h3><p>In the window that opens, drag <b>Pastedex</b> onto the <b>Applications</b> folder.</p></div>
-        <div class="step"><h3>Open</h3><p>Open Pastedex. The first time, go to <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>.</p></div>
-        <div class="step"><h3>Copy &amp; paste</h3><p>Copy as usual. Press <kbd>⇧⌘C</kbd> to bring anything back.</p></div>
+    <section class="section soft">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow">Pricing</span>
+          <h2 class="h2">One price. Every feature.</h2>
+          <p class="lead small">Use Pastedex free for 14 days. If it earns a place on your Mac, buy it once for $6.99. No subscription.</p>
+          <a class="link-arrow" href="pricing/">See pricing details<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="card plan">
+          <div class="price-line"><span class="amount">$6.99</span><span class="once">one-time payment</span></div>
+          <p class="local"></p>
+          <ul class="checks col"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Every feature, nothing held back</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Use it on all your own Macs</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Free updates for version 1</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>14-day free trial, no account needed</span></li></ul>
+          <a class="btn primary block" href="download/?start"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download free trial</a>
         </div>
       </div>
     </section>
 
-    <section id="pricing">
-      <div class="wrap">
-        <div class="head"><h2>Simple pricing</h2><p>Try everything free for 14 days. Pay once if you love it.</p></div>
-        <div class="price-card">
-          <div class="name">Pastedex</div>
-          <div class="amount">$6.99</div>
-          <div class="local"></div>
-          <div class="once">one-time payment</div>
-          <ul><li>Every feature included</li><li>Use it on all your own Macs</li><li>Free updates for version 1</li><li>14-day free trial, no account needed</li></ul>
-          <a class="btn primary" aria-disabled="true" role="link">Buy now — coming soon</a>
-          <a class="btn ghost" href="https://github.com/bankhoahoc66662-web/pastedex/releases/latest/download/Pastedex.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download free trial</a>
-          <p class="note">Prices in US dollars. Local taxes may apply.</p>
-        </div>
+    <section class="section">
+      <div class="wrap narrow">
+        <div class="section-head"><h2>Questions &amp; answers</h2></div>
+        <div class="faq"><details class="qa"><summary>Which Macs does Pastedex run on?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">Any Mac with macOS 14 or later, with Apple silicon (M1 and newer) or an Intel processor.</div></details><details class="qa"><summary>What happens after the free trial?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">After 14 days Pastedex asks for a license key. Your history and settings are kept, so once you enter a key everything is exactly as you left it.</div></details><details class="qa"><summary>Can I use one license on several Macs?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">Yes, on all the Macs you use yourself. Enter the same key on each of them.</div></details><details class="qa"><summary>Does Pastedex send my clipboard anywhere?<svg class="icon caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="answer">No. Your history is stored only on your Mac. Pastedex goes online only to check for updates, and that check contains nothing you copied.</div></details></div>
+        <p class="center more"><a class="link-arrow" href="faq/">More questions and answers<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       </div>
     </section>
 
-    <section class="soft" id="faq">
+    <section class="cta-band">
       <div class="wrap">
-        <div class="head"><h2>Questions & answers</h2></div>
-        <div class="faq">
-        <details><summary>What happens after the free trial?</summary><p>Pastedex keeps your history, but you need a license key to open it. Enter the key in Settings → General and everything is back.</p></details>
-        <details><summary>Does Pastedex send my clipboard anywhere?</summary><p>No. Your history is stored only on your Mac. Pastedex only goes online to check for updates.</p></details>
-        <details><summary>Which Macs are supported?</summary><p>Any Mac with macOS 14 Sonoma or later, with Apple silicon or Intel.</p></details>
-        <details><summary>Why does macOS ask me to confirm the first launch?</summary><p>Pastedex is not yet notarized by Apple, so macOS asks you to confirm once in System Settings → Privacy &amp; Security → Open Anyway.</p></details>
-        <details><summary>Can I use one license on several Macs?</summary><p>Yes, on all the Macs you use yourself.</p></details>
+        <div>
+          <h2>Try Pastedex free for 14 days</h2>
+          <p>No account and no credit card. Download it, copy as usual and see how much time you save.</p>
+        </div>
+        <div class="cta">
+          <a class="btn light lg" href="download/?start"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download free trial</a>
+          <a class="btn outline-light lg" href="pricing/">$6.99 · pay once</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer>
+  <footer class="site-footer">
     <div class="wrap">
-      <div>
-        <div>Pastedex is made by Lâm Dũng, an independent developer in Hanoi, Vietnam.</div>
-        <div>© 2026 Lâm Dũng. All rights reserved.</div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="32" height="32"><span>Paste<span class="dex">dex</span></span></a>
+          <p>Pastedex is made by Lâm Dũng, an independent developer in Hanoi, Vietnam.</p>
+          
+        </div>
+        <div><h2>Product</h2><ul><li><a href="features/">Features</a></li><li><a href="pricing/">Pricing</a></li><li><a href="download/">Download</a></li><li><a href="changelog/">What&#x27;s new</a></li></ul></div><div><h2>Resources</h2><ul><li><a href="help/">Help Center</a></li><li><a href="guides/">Guides</a></li><li><a href="faq/">FAQ</a></li><li><a href="https://github.com/bankhoahoc66662-web/pastedex/releases">All releases</a></li></ul></div><div><h2>Pastedex</h2><ul><li><a href="about/">About</a></li><li><a href="privacy/">Privacy</a></li><li><a href="help/">Contact support</a></li></ul></div>
       </div>
-      <span class="sp"><a href="mailto:sjeudung@gmail.com">Support</a><a href="privacy.html">Privacy</a></span>
+      <div class="footer-bottom">
+        <span>© 2026 Lâm Dũng. All rights reserved.</span>
+        <span class="footer-langs"><a href="./" hreflang="en" lang="en" data-lang="en">English</a> · <a href="vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a> · <a href="zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></span>
+      </div>
     </div>
   </footer>
 </body>

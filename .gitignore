@@ -1,0 +1,4 @@
+# Support email for the generated pages (each machine sets its own; see README.md)
+contact.txt
+__pycache__/
+.DS_Store

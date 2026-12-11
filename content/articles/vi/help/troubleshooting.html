@@ -1,0 +1,46 @@
+<!--
+title: Xử lý sự cố
+description: Cách xử lý các lỗi thường gặp với Pastedex: macOS chặn lần mở đầu, phím tắt không chạy, thiếu mục trong lịch sử, và cách gỡ cài đặt sạch sẽ.
+nav: Xử lý sự cố
+order: 5
+updated: 2026-12-11
+-->
+<p>Hầu hết sự cố đều có cách sửa nhanh. Tìm trường hợp của bạn bên dưới. Nếu không có, hãy gửi email tới {contact}.</p>
+
+<h2>macOS báo không thể mở Pastedex</h2>
+<p>Pastedex chưa được Apple công chứng nên macOS chặn ở lần mở đầu. Bấm <strong>Xong</strong>, mở <strong>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</strong>, kéo xuống dưới và bấm <strong>Vẫn mở</strong>. Bạn chỉ phải làm một lần.</p>
+
+<h2>Pastedex nhắc chuyển app vào Ứng dụng</h2>
+<p>Bạn đang mở Pastedex thẳng từ file cài đặt hoặc thư mục Tải về. Hãy thoát app, kéo <strong>Pastedex</strong> vào thư mục <strong>Ứng dụng</strong> rồi mở lại từ đó. Pastedex chỉ tự cập nhật được khi nằm trong Ứng dụng.</p>
+
+<h2>Nhấn phím tắt nhưng Pastedex không mở</h2>
+<ul>
+  <li>Kiểm tra Pastedex có đang chạy không: biểu tượng của app phải nằm trên thanh menu.</li>
+  <li>Có thể ứng dụng khác đang dùng cùng phím tắt. Trong <strong>Thiết lập → Cài đặt chung</strong>, đặt phím tắt khác ở dòng <strong>Mở</strong>.</li>
+</ul>
+
+<h2>Không thấy biểu tượng trên thanh menu</h2>
+<p>Biểu tượng có thể đang bị ẩn, hoặc bị các biểu tượng khác che trên màn hình nhỏ. Mở Pastedex từ thư mục Ứng dụng để hiện cửa sổ, rồi vào <strong>Thiết lập → Giao diện</strong> và bật <strong>Hiển thị biểu tượng menu</strong>.</p>
+
+<h2>Tự động dán không hoạt động</h2>
+<p>Pastedex cần quyền Trợ năng để dán thay bạn. Xem <a href="{link_help_auto_paste}">Bật tự động dán</a> để biết các bước và cách sửa sau khi cập nhật.</p>
+
+<h2>Thứ tôi vừa sao chép không có trong lịch sử</h2>
+<ul>
+  <li><strong>Đang tạm dừng</strong>: nếu biểu tượng trên thanh menu mờ đi, Pastedex đang tạm dừng. Giữ <kbd>⌥</kbd> và bấm biểu tượng để chạy lại.</li>
+  <li><strong>Ứng dụng bị loại trừ</strong>: kiểm tra danh sách trong <strong>Thiết lập → Loại trừ</strong>.</li>
+  <li><strong>Mật khẩu</strong>: nội dung được trình quản lý mật khẩu đánh dấu bí mật sẽ theo quy tắc trong <strong>Thiết lập → Lưu trữ</strong>.</li>
+  <li><strong>Đã tắt loại nội dung</strong>: trong <strong>Thiết lập → Lưu trữ</strong>, đảm bảo đã chọn cả chữ, ảnh và tệp.</li>
+  <li><strong>Lịch sử đầy</strong>: khi lịch sử đạt giới hạn, các mục cũ nhất bị xóa. Tăng giới hạn trong <strong>Thiết lập → Lưu trữ</strong>, hoặc ghim những gì muốn giữ.</li>
+</ul>
+
+<h2>Cập nhật</h2>
+<p>Pastedex tự kiểm tra bản cập nhật. Muốn kiểm tra ngay, vào <strong>Thiết lập → Cài đặt chung</strong> và bấm <strong>Kiểm tra ngay</strong>. Bạn luôn có thể tải bản mới nhất ở <a href="{link_download}">trang tải về</a>.</p>
+
+<h2 id="uninstall">Gỡ cài đặt Pastedex</h2>
+<ol>
+  <li>Bấm biểu tượng Pastedex trên thanh menu và chọn <strong>Thoát</strong>.</li>
+  <li>Kéo <strong>Pastedex</strong> từ thư mục Ứng dụng vào Thùng rác.</li>
+  <li>Trong <strong>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Trợ năng</strong>, chọn Pastedex và bấm <strong>–</strong>.</li>
+  <li>Muốn xóa cả lịch sử và cài đặt: mở Finder, chọn <strong>Đi → Đi tới thư mục…</strong>, nhập <code>~/Library/Containers/</code> rồi chuyển thư mục <code>com.pastedex.Pastedex</code> vào Thùng rác.</li>
+</ol>

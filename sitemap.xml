@@ -1,9 +1,411 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bankhoahoc66662-web.github.io/pastedex/</loc></url>
-  <url><loc>https://bankhoahoc66662-web.github.io/pastedex/privacy.html</loc></url>
-  <url><loc>https://bankhoahoc66662-web.github.io/pastedex/vi/</loc></url>
-  <url><loc>https://bankhoahoc66662-web.github.io/pastedex/vi/privacy.html</loc></url>
-  <url><loc>https://bankhoahoc66662-web.github.io/pastedex/zh/</loc></url>
-  <url><loc>https://bankhoahoc66662-web.github.io/pastedex/zh/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/features/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/features/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/features/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/features/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/features/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/features/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/pricing/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/pricing/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/pricing/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/pricing/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/pricing/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/pricing/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/download/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/download/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/download/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/download/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/download/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/download/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/download/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/download/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/download/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/download/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/download/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/download/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/faq/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/faq/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/faq/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/faq/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/faq/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/faq/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/changelog/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/changelog/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/changelog/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/changelog/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/changelog/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/changelog/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/help/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/help/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/help/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/guides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/guides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/guides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/about/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/about/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/about/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/about/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/about/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/about/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/guides/clipboard-history-mac/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/clipboard-history-mac/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/guides/clipboard-history-mac/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/clipboard-history-mac/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/guides/clipboard-history-mac/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/clipboard-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/clipboard-history-mac/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/guides/mac-copy-paste-shortcuts/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/mac-copy-paste-shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/guides/mac-copy-paste-shortcuts/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/mac-copy-paste-shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/guides/mac-copy-paste-shortcuts/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/guides/mac-copy-paste-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/guides/mac-copy-paste-shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/help/auto-paste/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/auto-paste/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/help/auto-paste/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/auto-paste/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/help/auto-paste/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/auto-paste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/auto-paste/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/help/getting-started/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/getting-started/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/help/getting-started/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/getting-started/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/help/getting-started/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/getting-started/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/getting-started/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/help/keyboard-shortcuts/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/keyboard-shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/help/keyboard-shortcuts/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/keyboard-shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/help/keyboard-shortcuts/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/keyboard-shortcuts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/keyboard-shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/help/license-key/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/license-key/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/help/license-key/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/license-key/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/help/license-key/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/license-key/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/license-key/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/help/troubleshooting/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/troubleshooting/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/help/troubleshooting/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/troubleshooting/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/help/troubleshooting/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/help/troubleshooting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/help/troubleshooting/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/privacy/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/vi/privacy/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bankhoahoc66662-web.github.io/pastedex/zh/privacy/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bankhoahoc66662-web.github.io/pastedex/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bankhoahoc66662-web.github.io/pastedex/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bankhoahoc66662-web.github.io/pastedex/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bankhoahoc66662-web.github.io/pastedex/privacy/"/>
+  </url>
 </urlset>

@@ -1,0 +1,8 @@
+# GitHub Pages copies the generated pages as they are (they have no front matter).
+# These are the sources build.py reads; they are not part of the website.
+exclude:
+  - build.py
+  - content
+  - contact.txt
+  - README.md
+  - __pycache__

@@ -1,0 +1,46 @@
+<!--
+title: Troubleshooting
+description: Solutions to common Pastedex problems: macOS blocks the first launch, the shortcut doesn't work, items are missing, and how to uninstall completely.
+nav: Troubleshooting
+order: 5
+updated: 2026-12-11
+-->
+<p>Most problems have a quick fix. Find yours below. If it isn't here, email {contact}.</p>
+
+<h2>macOS says Pastedex can't be opened</h2>
+<p>Pastedex is not notarized by Apple, so macOS blocks it the first time. Click <strong>Done</strong>, open <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>. You only need to do this once.</p>
+
+<h2>Pastedex asks to be moved to Applications</h2>
+<p>You opened Pastedex straight from the installer or the Downloads folder. Quit it, drag <strong>Pastedex</strong> into your <strong>Applications</strong> folder and open it from there. Pastedex can only update itself from Applications.</p>
+
+<h2>The shortcut doesn't open Pastedex</h2>
+<ul>
+  <li>Check that Pastedex is running: its icon should be in the menu bar.</li>
+  <li>Another app may use the same shortcut. In <strong>Preferences → General</strong>, record a different shortcut next to <strong>Open</strong>.</li>
+</ul>
+
+<h2>I can't find the menu bar icon</h2>
+<p>The icon may be hidden, or covered by other icons on a small screen. Open Pastedex from your Applications folder: its window appears. Then open <strong>Preferences → Appearance</strong> and turn on <strong>Show menu icon</strong>.</p>
+
+<h2>Auto-paste doesn't work</h2>
+<p>Pastedex needs permission in Accessibility to paste for you. See <a href="{link_help_auto_paste}">Turn on auto-paste</a> for the steps and the fix after an update.</p>
+
+<h2>Something I copied isn't in the history</h2>
+<ul>
+  <li><strong>Paused</strong>: if the menu bar icon looks dimmed, Pastedex is paused. <kbd>⌥</kbd>-click it to resume.</li>
+  <li><strong>Ignored app</strong>: check the list in <strong>Preferences → Ignore</strong>.</li>
+  <li><strong>Password</strong>: copies that password managers mark as concealed follow the rules in <strong>Preferences → Storage</strong>.</li>
+  <li><strong>Type turned off</strong>: in <strong>Preferences → Storage</strong>, make sure text, images and files are all selected.</li>
+  <li><strong>History full</strong>: older items are removed when the history reaches its size. Increase it in <strong>Preferences → Storage</strong>, or pin what you want to keep.</li>
+</ul>
+
+<h2>Updates</h2>
+<p>Pastedex checks for updates automatically. To check now, open <strong>Preferences → General</strong> and click <strong>Check now</strong>. You can always download the latest version from the <a href="{link_download}">download page</a>.</p>
+
+<h2 id="uninstall">Uninstall Pastedex</h2>
+<ol>
+  <li>Click the Pastedex icon in the menu bar and choose <strong>Quit</strong>.</li>
+  <li>Drag <strong>Pastedex</strong> from Applications to the Trash.</li>
+  <li>In <strong>System Settings → Privacy &amp; Security → Accessibility</strong>, select Pastedex and click <strong>–</strong>.</li>
+  <li>To also delete your history and settings, open Finder, choose <strong>Go → Go to Folder…</strong>, enter <code>~/Library/Containers/</code> and move the <code>com.pastedex.Pastedex</code> folder to the Trash.</li>
+</ol>

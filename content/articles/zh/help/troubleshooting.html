@@ -1,0 +1,46 @@
+<!--
+title: 故障排除
+description: Pastedex 常见问题的解决方法：macOS 阻止首次打开、快捷键无效、历史中缺少项目，以及如何彻底卸载。
+nav: 故障排除
+order: 5
+updated: 2026-12-11
+-->
+<p>大多数问题都能快速解决。请在下面找到你的情况。如果没有，请发送邮件至 {contact}。</p>
+
+<h2>macOS 提示无法打开 Pastedex</h2>
+<p>Pastedex 尚未经过 Apple 公证，因此 macOS 会在首次打开时阻止它。点按<strong>完成</strong>，打开<strong>系统设置 → 隐私与安全性</strong>，向下滚动并点按<strong>仍要打开</strong>。只需操作一次。</p>
+
+<h2>Pastedex 提示移到“应用程序”文件夹</h2>
+<p>你是直接从安装盘或“下载”文件夹打开的 Pastedex。请退出应用，把 <strong>Pastedex</strong> 拖到<strong>应用程序</strong>文件夹，再从那里打开。只有在“应用程序”文件夹中，Pastedex 才能自动更新。</p>
+
+<h2>按快捷键没有打开 Pastedex</h2>
+<ul>
+  <li>确认 Pastedex 正在运行：它的图标应该出现在菜单栏中。</li>
+  <li>可能有其他应用使用了相同的快捷键。在<strong>偏好设置 → 通用</strong>中，为<strong>打开</strong>设置其他快捷键。</li>
+</ul>
+
+<h2>找不到菜单栏图标</h2>
+<p>图标可能被隐藏了，或在小屏幕上被其他图标遮住。从“应用程序”文件夹打开 Pastedex，它的窗口就会出现。然后打开<strong>偏好设置 → 外观</strong>，开启<strong>显示菜单栏图标</strong>。</p>
+
+<h2>自动粘贴不起作用</h2>
+<p>Pastedex 需要辅助功能权限才能替你粘贴。操作步骤以及更新后的修复方法，请参阅<a href="{link_help_auto_paste}">开启自动粘贴</a>。</p>
+
+<h2>刚复制的内容没有出现在历史中</h2>
+<ul>
+  <li><strong>已暂停</strong>：如果菜单栏图标变暗，说明 Pastedex 已暂停。按住 <kbd>⌥</kbd> 点按图标即可恢复。</li>
+  <li><strong>应用被忽略</strong>：检查<strong>偏好设置 → 忽略</strong>中的列表。</li>
+  <li><strong>密码</strong>：被密码管理器标记为隐藏的内容，遵循<strong>偏好设置 → 存储</strong>中的规则。</li>
+  <li><strong>关闭了某种类型</strong>：在<strong>偏好设置 → 存储</strong>中，确认文本、图片和文件都已勾选。</li>
+  <li><strong>历史已满</strong>：历史记录达到上限后，最早的项目会被删除。可在<strong>偏好设置 → 存储</strong>中提高上限，或置顶想保留的内容。</li>
+</ul>
+
+<h2>更新</h2>
+<p>Pastedex 会自动检查更新。要立即检查，请打开<strong>偏好设置 → 通用</strong>并点按<strong>检查更新</strong>。你也可以随时在<a href="{link_download}">下载页面</a>获取最新版本。</p>
+
+<h2 id="uninstall">卸载 Pastedex</h2>
+<ol>
+  <li>点按菜单栏中的 Pastedex 图标，选择<strong>退出</strong>。</li>
+  <li>把 <strong>Pastedex</strong> 从“应用程序”文件夹拖到废纸篓。</li>
+  <li>在<strong>系统设置 → 隐私与安全性 → 辅助功能</strong>中，选择 Pastedex 并点按 <strong>–</strong>。</li>
+  <li>如果还想删除历史记录和设置：打开访达，选择<strong>前往 → 前往文件夹…</strong>，输入 <code>~/Library/Containers/</code>，把 <code>com.pastedex.Pastedex</code> 文件夹移到废纸篓。</li>
+</ol>
