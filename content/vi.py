@@ -311,6 +311,11 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.3": [
+                    "Gửi góp ý ngay trong Pastedex: chọn <b>Góp ý…</b> ở cuối cửa sổ để báo lỗi, đề xuất tính năng hoặc đặt câu hỏi.",
+                    "Các nút ở cuối cửa sổ nằm gọn trên một dòng, không còn bị cắt chữ.",
+                    "Nút Trang web và nút Mua mở đúng ngôn ngữ của bạn.",
+                ],
                 "1.1.2": [
                     "File cài đặt mới: mở <b>Pastedex.dmg</b> rồi kéo Pastedex vào Applications.",
                     "Cửa sổ chào mừng khi mở lần đầu giúp bạn xem phím tắt, bật tự động dán và mở khi đăng nhập.",

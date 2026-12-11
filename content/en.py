@@ -313,6 +313,11 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.3": [
+                    "Send feedback from Pastedex: choose <b>Feedback…</b> at the bottom of the window to report a problem, suggest a feature or ask a question.",
+                    "The actions at the bottom of the window fit on one line without cutting off their names.",
+                    "The website and Buy links open in your language.",
+                ],
                 "1.1.2": [
                     "New installer: open <b>Pastedex.dmg</b> and drag Pastedex into Applications.",
                     "A welcome window on first launch helps you set up the shortcut, auto-paste and opening at login.",
