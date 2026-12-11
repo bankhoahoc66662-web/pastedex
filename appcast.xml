@@ -6,5 +6,14 @@
     <description>Pastedex updates</description>
     <language>en</language>
     <!-- RELEASES -->
+    <item>
+      <title>1.1.0</title>
+      <pubDate>Fri, 11 Dec 2026 11:25:02 +0000</pubDate>
+      <sparkle:version>202612111824</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[First release of Pastedex: clipboard history for Mac with instant search, pins, app icons and a 14-day free trial.]]></description>
+      <enclosure url="https://github.com/bankhoahoc66662-web/pastedex/releases/download/v1.1.0/Pastedex-1.1.0.zip" type="application/octet-stream" sparkle:edSignature="ugUiVMBNvtjj40ssLG4wwm4gVVeMYQrOfiddRBm8lYuJijTUg/QHySmLKZAnwmqfwOvbz/OCWCOY8KvgcSgcAg==" length="8091090"/>
+    </item>
   </channel>
 </rss>
