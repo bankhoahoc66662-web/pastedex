@@ -304,6 +304,9 @@ def brand(page):
             f'<span>Paste<span class="dex">dex</span></span></a>')
 
 
+CURRENT = ' aria-current="true"'
+
+
 def header(page):
     t = page.lang
     ui = t["ui"]
@@ -313,7 +316,7 @@ def header(page):
         items.append(f'<a href="{page.link(PAGES[key])}"{current}>{esc(ui["nav"][key])}</a>')
     languages = "".join(
         f'<li><a href="{page.link(page.path_in(l), l)}" hreflang="{l["hreflang"]}" lang="{l["html_lang"]}" '
-        f'data-lang="{l["file"]}"{" aria-current=\"true\"" if l is t else ""}>{esc(l["label"])}</a></li>'
+        f'data-lang="{l["file"]}"{CURRENT if l is t else ""}>{esc(l["label"])}</a></li>'
         for l in page.site["langs"])
     return f"""<a class="skip" href="#main">{esc(ui['skip'])}</a>
   <header class="site-header">

@@ -35,11 +35,11 @@ updated: 2026-12-11
 -->
 ```
 
-Inside articles, `{link_download}`, `{link_help_auto_paste}` (any page or article, with `/` and `-` written as `_`), `{price}`, `{contact}` and `{version}` are filled in by the build.
+Inside articles, `{link_download}`, `{link_help_auto_paste}` (any page or article, with `/` and `-` written as `_`), `{price}`, `{contact}`, `{version}` and `{assets}` are filled in by the build. Images for articles live in `assets/articles/` and are written as `<img src="{assets}articles/name.jpg" alt="…">`.
 
-The build checks that every language has the same pages, articles and keys as English, and stops with a list of what is missing. It also writes `sitemap.xml`, `robots.txt`, `404.html` and redirects for old addresses, and removes pages that are no longer generated (listed in `.generated`).
+The build checks that every language has the same pages and keys as English, and stops with a list of what is missing. An article can be in only some languages: it is published in those, and its language menu sends the others to the section page. It also writes `sitemap.xml`, `robots.txt`, `404.html` and redirects for old addresses, and removes pages that are no longer generated (listed in `.generated`).
 
-- **New article:** add the file under `content/articles/en/...` and the same path in every other language.
+- **New article:** easiest with the admin tool ("Quản lý Pastedex.command" next to this folder), which writes the file, rebuilds and publishes. By hand: add the file under `content/articles/<lang>/guides/` or `help/` in one or more languages, using the same file name for translations.
 - **New language:** copy `content/en.py` and `content/articles/en`, translate them, and add the file name to `LANGUAGES` in `build.py`.
 - **Release notes:** `scripts/release.sh` rebuilds the site after adding the new version to `appcast.xml`. To show translated notes on the changelog page, add the version to `pages.changelog.notes` in each language file; otherwise the notes from the appcast are shown.
 
