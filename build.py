@@ -26,13 +26,13 @@ import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import date
-from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# Change SITE to https://pastedex.com/ once the domain points to GitHub Pages.
-SITE = "https://bankhoahoc66662-web.github.io/pastedex/"
-BASE_PATH = urlparse(SITE).path or "/"
+# The main address of the website (Cloudflare). GitHub Pages serves a copy at
+# https://bankhoahoc66662-web.github.io/pastedex/, where the app's update feed lives;
+# its pages point search engines here. Change SITE once you have your own domain.
+SITE = "https://www.pastedex.workers.dev/"
 REPO = "https://github.com/bankhoahoc66662-web/pastedex"
 DOWNLOAD = REPO + "/releases/latest/download/Pastedex.dmg"
 RELEASES = REPO + "/releases"
@@ -848,10 +848,10 @@ def render_article(page, article):
 def render_404(site):
     t = site["langs"][0]
     page = Page(site, t, "404", "", None)
-    page.root = BASE_PATH  # served at any address, so links start from the site root
+    page.root = SITE  # served at any address and on both hosts, so links are absolute
     blocks = "".join(
         f'<div lang="{l["html_lang"]}"><h2 class="h3">{esc(l["ui"]["not_found"]["title"])}</h2><p>{esc(l["ui"]["not_found"]["text"])}</p>'
-        f'<p><a class="btn ghost" href="{BASE_PATH}{l["prefix"]}">{esc(l["ui"]["not_found"]["home"])}</a></p></div>'
+        f'<p><a class="btn ghost" href="{SITE}{l["prefix"]}">{esc(l["ui"]["not_found"]["home"])}</a></p></div>'
         for l in site["langs"])
     main = f"""    <section class="page-hero">
       <div class="wrap narrow center">

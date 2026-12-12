@@ -1,0 +1,91 @@
+# Builds the website and puts it on Cloudflare (https://www.pastedex.workers.dev/).
+#
+# - On every push to main (a release, a change made on a computer).
+# - Every 5 minutes it asks the admin page for articles published there; when there are
+#   some, it writes them into the repository, builds, commits and deploys. Otherwise the run
+#   stops after that question, in a few seconds.
+# - At once when the admin page has a GitHub token to start it ("repository_dispatch").
+#
+# Secrets (Settings > Secrets and variables > Actions): SYNC_TOKEN, CLOUDFLARE_API_TOKEN,
+# CLOUDFLARE_ACCOUNT_ID, PASTEDEX_SUPPORT_EMAIL. GitHub Pages keeps serving its own copy of
+# this repository, with the app's update feed (appcast.xml).
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [publish]
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SYNC_URL: https://www.pastedex.workers.dev/admin/sync
+      SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch articles published on the admin page
+        id: fetch
+        run: python3 tools/sync.py fetch
+
+      - name: Build the website
+        id: build
+        if: steps.fetch.outputs.work == 'true'
+        env:
+          PASTEDEX_SUPPORT_EMAIL: ${{ secrets.PASTEDEX_SUPPORT_EMAIL }}
+        run: python3 build.py 2>&1 | tee "$RUNNER_TEMP/pastedex-build.log"
+
+      - name: Save to GitHub
+        id: save
+        if: steps.fetch.outputs.work == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Publish from the admin page"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.fetch.outputs.work == 'true'
+        with:
+          node-version: 22
+
+      - name: Put the website on Cloudflare
+        id: deploy
+        if: steps.fetch.outputs.work == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+        run: npx --yes wrangler@4 deploy --config cloudflare/wrangler.toml
+
+      - name: Tell the admin page
+        if: steps.fetch.outputs.work == 'true'
+        run: python3 tools/sync.py report
+
+      - name: Tell the admin page what went wrong
+        if: failure() && steps.fetch.outcome == 'success'
+        run: |
+          if [ "${{ steps.build.outcome }}" = "failure" ]; then step=build
+          elif [ "${{ steps.save.outcome }}" = "failure" ]; then step=save
+          else step=deploy; fi
+          python3 tools/sync.py fail "$step"

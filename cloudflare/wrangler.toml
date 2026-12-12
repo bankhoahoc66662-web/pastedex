@@ -1,0 +1,21 @@
+# The website on Cloudflare, at https://www.pastedex.workers.dev/ (account subdomain "pastedex",
+# Worker "www"). The GitHub Action (.github/workflows/publish.yml) deploys it after each build:
+#   npx wrangler deploy --config cloudflare/wrangler.toml
+# Files listed in ../.assetsignore (sources, tools) are not published.
+name = "www"
+main = "worker.js"
+compatibility_date = "2025-10-01"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = ".."
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+# These paths go to the Worker (and on to pastedex-api) even if a file had the same name.
+run_worker_first = ["/admin", "/admin/*", "/v1/*"]
+
+[[services]]
+binding = "API"
+service = "pastedex-api"

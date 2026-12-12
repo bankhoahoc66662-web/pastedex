@@ -1,0 +1,16 @@
+# Not part of the website on Cloudflare: sources of the build, tools and settings.
+.git
+.github
+.gitignore
+.assetsignore
+.generated
+.DS_Store
+__pycache__
+node_modules
+_config.yml
+README.md
+build.py
+contact.txt
+content
+cloudflare
+tools

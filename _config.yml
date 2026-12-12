@@ -6,3 +6,5 @@ exclude:
   - contact.txt
   - README.md
   - __pycache__
+  - cloudflare
+  - tools
