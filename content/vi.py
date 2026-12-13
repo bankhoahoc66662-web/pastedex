@@ -311,6 +311,10 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.4": [
+                    "Pastedex có chữ ký riêng. Nếu tự động dán ngừng chạy sau bản cập nhật này, hãy mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Trợ năng</b>, bấm <b>–</b> để xóa Pastedex rồi bấm <b>+</b> để thêm lại (<a href=\"{link_help_auto_paste}\">xem hướng dẫn</a>).",
+                    "Lịch sử, thiết lập và mã bản quyền của bạn được giữ nguyên.",
+                ],
                 "1.1.3": [
                     "Gửi góp ý ngay trong Pastedex: chọn <b>Góp ý…</b> ở cuối cửa sổ để báo lỗi, đề xuất tính năng hoặc đặt câu hỏi.",
                     "Các nút ở cuối cửa sổ nằm gọn trên một dòng, không còn bị cắt chữ.",
