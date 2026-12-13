@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- RELEASES -->
     <item>
+      <title>1.1.4</title>
+      <pubDate>Sun, 13 Dec 2026 01:56:29 +0000</pubDate>
+      <sparkle:version>202612130855</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Pastedex now has its own code signature. If auto-paste stops working after the update, remove Pastedex in System Settings → Privacy & Security → Accessibility and add it back. Pastedex có chữ ký riêng: nếu tự động dán ngừng chạy sau khi cập nhật, hãy xóa Pastedex trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Trợ năng rồi thêm lại.]]></description>
+      <enclosure url="https://github.com/bankhoahoc66662-web/pastedex/releases/download/v1.1.4/Pastedex-1.1.4.zip" type="application/octet-stream" sparkle:edSignature="YZrvZHzmuYkuypof5M/WbfhquWQ3XTLEGJja8v7FvMqq0nRLZDXXz1f9sHYyd9zPQ22F7yd7OCPVzRVUXpmUDA==" length="8327616"/>
+    </item>
+    <item>
       <title>1.1.3</title>
       <pubDate>Fri, 11 Dec 2026 14:19:57 +0000</pubDate>
       <sparkle:version>202612112119</sparkle:version>
