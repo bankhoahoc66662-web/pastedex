@@ -311,6 +311,9 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.7": [
+                    "Âm thanh mới: bật tiếng khi sao chép và tiếng khi dán, riêng từng loại, trong <b>Thiết lập → Chung → Âm thanh</b>. Chọn kiểu tiếng, nghe thử và chỉnh âm lượng.",
+                ],
                 "1.1.6": [
                     "Nút mới <b>Dán dạng văn bản thuần</b> trên mỗi mục có định dạng (chữ đậm, danh sách, cỡ chữ…): dán đúng phần chữ, không kèm định dạng.",
                 ],

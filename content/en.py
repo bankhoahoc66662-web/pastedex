@@ -313,6 +313,9 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.7": [
+                    "New sounds: turn on a sound when you copy and a sound when you paste, each on its own, in <b>Settings → General → Sounds</b>. Pick the sound, preview it and set the volume.",
+                ],
                 "1.1.6": [
                     "New <b>Paste as plain text</b> button on every copy that has formatting (bold, lists, font sizes…): it pastes just the text.",
                 ],
