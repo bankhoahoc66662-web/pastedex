@@ -25,7 +25,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/style.css?v=e4d4f1435b">
+  <link rel="stylesheet" href="../assets/style.css?v=20605067c5">
   <script src="../assets/site.js?v=a65bd6c234" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pastedex.workers.dev/"}, {"@type": "ListItem", "position": 2, "name": "Privacy", "item": "https://www.pastedex.workers.dev/privacy/"}]}</script>
 </head>
@@ -51,7 +51,7 @@
       <div class="article-head">
         <h1>Privacy Policy</h1>
         <p class="lead">How Pastedex handles your data: your clipboard history stays on your Mac, and this website uses no cookies or trackers.</p>
-        <p class="updated">Updated <time datetime="2026-12-11">December 11, 2026</time></p>
+        <p class="updated">Updated <time datetime="2026-12-15">December 15, 2026</time></p>
       </div>
       <article class="prose">
 <p>Short version: what you copy stays on your Mac. Pastedex has no account, no cloud and no analytics, and this website has no cookies or trackers.</p>
@@ -63,13 +63,18 @@
 <p>To make images searchable, Pastedex reads the text in copied images using the text recognition built into macOS. This happens entirely on your Mac.</p>
 
 <h2 id="what-goes-online">What goes online</h2>
-<p>Pastedex connects to the internet only to check for and download updates. The check asks this website for the list of versions; like any web request, it includes the app's name and version and your IP address. Updates are downloaded from GitHub. Nothing you copied is ever part of these requests.</p>
+<p>Pastedex connects to the internet in two cases only:</p>
+<ul>
+  <li><strong>Checking for updates.</strong> The app asks this website for the list of versions; like any web request, it includes the app's name and version and your IP address. Updates are downloaded from GitHub.</li>
+  <li><strong>Confirming a license key</strong> (for keys tied to a Mac). The app confirms it when you first enter the key, then renews it weekly when it can. Each time it sends the key, an anonymous code for your Mac (made from the hardware ID, and it cannot be turned back into it), the Mac model, the macOS version and the Pastedex version. The server uses them to count how many Macs the key is active on.</li>
+</ul>
+<p>Nothing you copied is ever part of these requests.</p>
 
 <h2 id="license-keys">License keys</h2>
-<p>A license key contains the name it was issued to. Pastedex checks the key on your Mac; it is not sent anywhere.</p>
+<p>A license key contains the name it was issued to. Older keys (starting with <code>PDX1-</code>) are checked on your Mac and sent nowhere. Newer keys tied to a Mac are confirmed with our server as described above.</p>
 
 <h2 id="this-website">This website</h2>
-<p>This website does not use cookies, analytics or trackers. It is hosted on GitHub Pages, and GitHub may log technical data such as IP addresses to keep its service secure. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+<p>This website does not use cookies, analytics or trackers. It is hosted on GitHub Pages and Cloudflare, and they may log technical data such as IP addresses to keep its service secure. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
 
 <h2 id="email">Email</h2>
 <p>If you email us, your address and message are used only to reply to you.</p>

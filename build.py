@@ -423,10 +423,10 @@ def app_jsonld(page):
     }
 
 
-def page_head(eyebrow, h1, lead, extra=""):
+def page_head(eyebrow, h1, lead, extra="", narrow=True):
     eyebrow = f'<span class="eyebrow">{esc(eyebrow)}</span>' if eyebrow else ""
     return f"""    <section class="page-hero">
-      <div class="wrap narrow">
+      <div class="wrap{' narrow' if narrow else ''}">
         {eyebrow}
         <h1>{h1}</h1>
         <p class="lead">{lead}</p>{extra}
@@ -602,7 +602,7 @@ def render_features(page):
       </div>
     </section>""" for i, g in enumerate(p["groups"]))
     main = f"""    <div class="wrap">{crumbs}</div>
-{page_head(p['eyebrow'], p['h1'], p['lead'], f'<nav class="chips" aria-label="{esc(p["eyebrow"])}">{nav}</nav>')}
+{page_head(p['eyebrow'], p['h1'], p['lead'], f'<nav class="chips" aria-label="{esc(p["eyebrow"])}">{nav}</nav>', narrow=False)}
 {groups}
 {cta_band(page)}"""
     return layout(page, p["title"], p["description"], main, [crumbs_ld, app_jsonld(page)])
@@ -618,7 +618,7 @@ def render_pricing(page):
     rows = "".join(f'<tr><th scope="row">{esc(r[0])}</th><td>{r[1]}</td><td>{r[2]}</td></tr>' for r in p["compare"]["rows"])
     faq_items = [item for item in t["pages"]["faq"]["all"] if item[0] in p["faq_ids"]]
     main = f"""    <div class="wrap">{crumbs}</div>
-{page_head(p['eyebrow'], p['h1'], p['lead'])}
+{page_head(p['eyebrow'], p['h1'], p['lead'], narrow=False)}
     <section class="section tight">
       <div class="wrap pricing-grid">
         <div class="card plan featured">
@@ -725,7 +725,7 @@ def render_changelog(page):
     entries = []
     for i, r in enumerate(page.site["releases"]):
         notes = p["notes"].get(r["version"])
-        items = "".join(f"<li>{n}</li>" for n in notes) if notes else f"<li>{esc(r['notes'])}</li>"
+        items = "".join(f"<li>{fill(n, **page.vars())}</li>" for n in notes) if notes else f"<li>{esc(r['notes'])}</li>"
         badge = f'<span class="badge">{esc(p["latest"])}</span>' if i == 0 else ""
         entries.append(f"""        <article class="release" id="v{r['version']}">
           <div class="release-meta"><h2>{esc(r['version'])}{badge}</h2><time datetime="{r['date'].isoformat()}">{esc(page.date(r['date']))}</time></div>
@@ -773,7 +773,7 @@ def render_section_index(page):
                "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": page.url(a["key"] + "/"),
                                     "name": a["title"]} for i, a in enumerate(articles)]}
     main = f"""    <div class="wrap">{crumbs}</div>
-{page_head(p['eyebrow'], p['h1'], p['lead'])}
+{page_head(p['eyebrow'], p['h1'], p['lead'], narrow=False)}
     <section class="section tight">
       <div class="wrap">
         <div class="cards topics">{article_list(page, articles)}</div>{extra}

@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: How Pastedex handles your data: your clipboard history stays on your Mac, and this website uses no cookies or trackers.
 nav: Privacy
-updated: 2026-12-11
+updated: 2026-12-15
 -->
 <p>Short version: what you copy stays on your Mac. Pastedex has no account, no cloud and no analytics, and this website has no cookies or trackers.</p>
 
@@ -13,13 +13,18 @@ updated: 2026-12-11
 <p>To make images searchable, Pastedex reads the text in copied images using the text recognition built into macOS. This happens entirely on your Mac.</p>
 
 <h2>What goes online</h2>
-<p>Pastedex connects to the internet only to check for and download updates. The check asks this website for the list of versions; like any web request, it includes the app's name and version and your IP address. Updates are downloaded from GitHub. Nothing you copied is ever part of these requests.</p>
+<p>Pastedex connects to the internet in two cases only:</p>
+<ul>
+  <li><strong>Checking for updates.</strong> The app asks this website for the list of versions; like any web request, it includes the app's name and version and your IP address. Updates are downloaded from GitHub.</li>
+  <li><strong>Confirming a license key</strong> (for keys tied to a Mac). The app confirms it when you first enter the key, then renews it weekly when it can. Each time it sends the key, an anonymous code for your Mac (made from the hardware ID, and it cannot be turned back into it), the Mac model, the macOS version and the Pastedex version. The server uses them to count how many Macs the key is active on.</li>
+</ul>
+<p>Nothing you copied is ever part of these requests.</p>
 
 <h2>License keys</h2>
-<p>A license key contains the name it was issued to. Pastedex checks the key on your Mac; it is not sent anywhere.</p>
+<p>A license key contains the name it was issued to. Older keys (starting with <code>PDX1-</code>) are checked on your Mac and sent nowhere. Newer keys tied to a Mac are confirmed with our server as described above.</p>
 
 <h2>This website</h2>
-<p>This website does not use cookies, analytics or trackers. It is hosted on GitHub Pages, and GitHub may log technical data such as IP addresses to keep its service secure. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+<p>This website does not use cookies, analytics or trackers. It is hosted on GitHub Pages and Cloudflare, and they may log technical data such as IP addresses to keep its service secure. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
 
 <h2>Email</h2>
 <p>If you email us, your address and message are used only to reply to you.</p>

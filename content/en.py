@@ -179,7 +179,7 @@ T = {
 
         "pricing": {
             "title": "Pricing — Pastedex for Mac",
-            "description": "Pastedex costs $6.99, once. Try every feature free for 14 days, then buy one license for all your own Macs. No subscription.",
+            "description": "Pastedex costs $6.99, once. Try every feature free for 14 days, then buy one license for your Mac. No subscription.",
             "eyebrow": "Pricing",
             "h1": "Simple, honest pricing",
             "lead": "Try everything free for 14 days. If you like it, pay once and keep it.",
@@ -188,7 +188,7 @@ T = {
                 "local": "",
                 "includes": [
                     "Every feature, nothing held back",
-                    "Use it on all your own Macs",
+                    "One license per Mac, and you can move it to a new Mac any time",
                     "Free updates for version 1",
                     "14-day free trial, no account needed",
                     "Email support from the developer",
@@ -207,7 +207,7 @@ T = {
                     ("Account needed", "No", "No"),
                 ],
             },
-            "callout": "Pay once, no subscription. Your license key is checked on your Mac, works offline and covers every Mac you use yourself.",
+            "callout": "Pay once, no subscription. Each license key works on one Mac. When you switch Macs, remove the key on the old one and enter it on the new one. Entering a key the first time needs internet; after that the app works as usual.",
             "faq_title": "Pricing questions",
             "faq_ids": ["trial", "subscription", "buy", "license-macs", "updates", "lost-key"],
         },
@@ -273,8 +273,8 @@ T = {
                  "No. You pay once and the license is yours. Every update to version 1 is free."),
                 ("buy", "How can I buy Pastedex?",
                  "Online checkout is coming soon. Until then you can use the free trial, or email {contact} if you would like a license now."),
-                ("license-macs", "Can I use one license on several Macs?",
-                 "Yes, on all the Macs you use yourself. Enter the same key on each of them."),
+                ("license-macs", "How many Macs can one license key be used on?",
+                 "One Mac. When you switch Macs, click <b>Remove license</b> on the old one (Preferences → General), then enter the key on the new one. If the old Mac broke before you could do that, email {contact} and the key will be released for you."),
                 ("updates", "Are updates free?",
                  "Yes, all updates to version 1 are free. Pastedex checks for them automatically, and you install them with one click."),
                 ("lost-key", "I lost my license key. What can I do?",

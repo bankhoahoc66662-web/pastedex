@@ -2,7 +2,7 @@
 title: 隐私政策
 description: Pastedex 如何处理你的数据：剪贴板历史只保存在你的 Mac 上，本网站不使用 Cookie 或追踪工具。
 nav: 隐私
-updated: 2026-12-11
+updated: 2026-12-15
 -->
 <p>简而言之：你复制的内容留在你的 Mac 上。Pastedex 没有账户、没有云端、不做数据分析，本网站也没有 Cookie 或追踪工具。</p>
 
@@ -13,13 +13,18 @@ updated: 2026-12-11
 <p>为了让图片可以被搜索，Pastedex 使用 macOS 内置的文字识别功能读取所复制图片中的文字。整个过程完全在你的 Mac 上进行。</p>
 
 <h2>哪些内容会联网</h2>
-<p>Pastedex 只在检查和下载更新时连接互联网。检查更新时会从本网站获取版本列表；和所有网络请求一样，其中包含应用名称、版本号和你的 IP 地址。更新从 GitHub 下载。这些请求中绝不会包含你复制的任何内容。</p>
+<p>Pastedex 只在两种情况下联网：</p>
+<ul>
+  <li><strong>检查更新。</strong>App 会从本网站获取版本列表；和所有网络请求一样，其中包含应用名称、版本号和你的 IP 地址。更新从 GitHub 下载。</li>
+  <li><strong>确认许可证密钥</strong>（针对绑定 Mac 的密钥）。首次输入密钥时确认一次，之后在有网络时每周更新。每次会发送密钥、你 Mac 的匿名代码（由硬件 ID 生成，无法还原）、Mac 型号、macOS 版本和 Pastedex 版本。服务器用这些信息统计密钥已在几台 Mac 上激活。</li>
+</ul>
+<p>这些请求中绝不会包含你复制的任何内容。</p>
 
 <h2>许可证密钥</h2>
-<p>许可证密钥包含其授予对象的姓名。Pastedex 在你的 Mac 上验证密钥，不会发送到任何地方。</p>
+<p>许可证密钥包含其授予对象的姓名。旧密钥（以 <code>PDX1-</code> 开头）只在你的 Mac 上验证，不会发送到任何地方。绑定 Mac 的新密钥会按上述方式向服务器确认。</p>
 
 <h2>本网站</h2>
-<p>本网站不使用 Cookie、分析工具或追踪器。网站托管在 GitHub Pages 上，GitHub 可能会为保障服务安全而记录 IP 地址等技术数据。请参阅 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
+<p>本网站不使用 Cookie、分析工具或追踪器。网站托管在 GitHub Pages 和 Cloudflare 上，它们可能会为保障服务安全而记录 IP 地址等技术数据。请参阅 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
 
 <h2>电子邮件</h2>
 <p>如果你给我们发送邮件，你的邮箱地址和邮件内容只会用于回复你。</p>
