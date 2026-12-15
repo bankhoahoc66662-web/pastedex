@@ -313,6 +313,10 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.8": [
+                    "New button on picture items: <b>Paste the text in this picture</b>. Take a screenshot with writing on it and paste the writing as text (accented Vietnamese included).",
+                    "When Pastedex does not have the Accessibility permission it needs to paste, it now says so in a dialog, with a button that opens Settings and the steps to fix it, instead of silently not pasting.",
+                ],
                 "1.1.7": [
                     "New sounds: turn on a sound when you copy and a sound when you paste, each on its own, in <b>Settings → General → Sounds</b>. Pick the sound, preview it and set the volume.",
                 ],

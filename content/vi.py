@@ -311,6 +311,10 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.8": [
+                    "Nút mới trên mục hình ảnh: <b>Dán chữ trong hình ảnh này</b>. Chụp màn hình có chữ, rồi dán thành văn bản (đọc được cả tiếng Việt có dấu).",
+                    "Khi Pastedex chưa có quyền Trợ năng để tự dán, app giờ báo rõ bằng một hộp thoại, kèm nút mở thẳng Cài đặt và cách khắc phục, thay vì im lặng không dán.",
+                ],
                 "1.1.7": [
                     "Âm thanh mới: bật tiếng khi sao chép và tiếng khi dán, riêng từng loại, trong <b>Thiết lập → Chung → Âm thanh</b>. Chọn kiểu tiếng, nghe thử và chỉnh âm lượng.",
                 ],
