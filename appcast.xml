@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- RELEASES -->
     <item>
+      <title>1.1.9</title>
+      <pubDate>Tue, 15 Dec 2026 15:54:52 +0000</pubDate>
+      <sparkle:version>202612152254</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[License keys tied to your Mac, and keys with an end date for testers]]></description>
+      <enclosure url="https://github.com/bankhoahoc66662-web/pastedex/releases/download/v1.1.9/Pastedex-1.1.9.zip" type="application/octet-stream" sparkle:edSignature="2oJAPzoN9OoVo+9+qVudHkN515mLAcvBvHPSHrWDsZP9/TAWzbiRWIPyJi31akPWliMfoRCFea88DBhtN/q5DA==" length="8417468"/>
+    </item>
+    <item>
       <title>1.1.8</title>
       <pubDate>Tue, 15 Dec 2026 15:32:44 +0000</pubDate>
       <sparkle:version>202612152232</sparkle:version>
