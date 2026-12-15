@@ -242,7 +242,7 @@ T = {
             "requirements": [
                 "macOS {min_os} Sonoma trở lên",
                 "Máy Mac dùng chip Apple hoặc chip Intel",
-                "Chỉ cần mạng để kiểm tra bản cập nhật",
+                "Chỉ cần mạng để kiểm tra bản cập nhật và xác nhận mã bản quyền",
             ],
             "other": "Cần phiên bản cũ hơn?",
             "all_versions": "Tất cả phiên bản trên GitHub",
@@ -278,7 +278,7 @@ T = {
                 ("lost-key", "Tôi làm mất mã bản quyền thì sao?",
                  "Gửi email tới {contact} kèm tên hoặc email bạn đã dùng khi mua, bạn sẽ được gửi lại mã."),
                 ("privacy", "Pastedex có gửi nội dung bảng nhớ tạm đi đâu không?",
-                 "Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật, và lần kiểm tra đó không chứa bất cứ thứ gì bạn đã sao chép."),
+                 "Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật và, nếu mã bản quyền của bạn gắn với máy, để xác nhận mã. Những lần đó chỉ gửi mã bản quyền và một mã ẩn danh của máy Mac, không có bất cứ thứ gì bạn đã sao chép."),
                 ("passwords", "Còn mật khẩu tôi sao chép thì sao?",
                  "Trình quản lý mật khẩu đánh dấu mật khẩu bạn sao chép là bí mật. Pastedex có thể bỏ qua hoàn toàn, che bằng dấu chấm, ẩn khỏi tìm kiếm hoặc tự xóa sau khoảng thời gian bạn chọn."),
                 ("accessibility", "Vì sao Pastedex xin quyền Trợ năng?",
@@ -311,6 +311,10 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.9": [
+                    "Mã bản quyền mới <b>gắn với máy</b>: mỗi mã chỉ dùng được trên số máy Mac cho phép (mặc định 1 máy). Nhập mã lần đầu cần có mạng; sau đó app dùng bình thường không cần mạng.",
+                    "Hỗ trợ mã bản quyền <b>có thời hạn</b>, dùng để cho thử nghiệm. Trong <b>Thiết lập → Chung</b> hiện số ngày còn lại. Đổi máy: bấm <b>Gỡ mã bản quyền</b> trên máy cũ rồi nhập mã ở máy mới.",
+                ],
                 "1.1.8": [
                     "Nút mới trên mục hình ảnh: <b>Dán chữ trong hình ảnh này</b>. Chụp màn hình có chữ, rồi dán thành văn bản (đọc được cả tiếng Việt có dấu).",
                     "Khi Pastedex chưa có quyền Trợ năng để tự dán, app giờ báo rõ bằng một hộp thoại, kèm nút mở thẳng Cài đặt và cách khắc phục, thay vì im lặng không dán.",

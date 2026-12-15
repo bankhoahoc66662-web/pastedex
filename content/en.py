@@ -244,7 +244,7 @@ T = {
             "requirements": [
                 "macOS {min_os} Sonoma or later",
                 "A Mac with Apple silicon or an Intel processor",
-                "An internet connection only to check for updates",
+                "An internet connection only to check for updates and to confirm a license key",
             ],
             "other": "Need an older version?",
             "all_versions": "All releases on GitHub",
@@ -280,7 +280,7 @@ T = {
                 ("lost-key", "I lost my license key. What can I do?",
                  "Email {contact} with the name or email address you used to buy Pastedex, and you'll get your key again."),
                 ("privacy", "Does Pastedex send my clipboard anywhere?",
-                 "No. Your history is stored only on your Mac. Pastedex goes online only to check for updates, and that check contains nothing you copied."),
+                 "No. Your history is stored only on your Mac. Pastedex goes online only to check for updates and, if your license key is tied to your Mac, to confirm it. Those requests carry the key and an anonymous code for your Mac, and nothing you copied."),
                 ("passwords", "What about the passwords I copy?",
                  "Password managers mark the passwords you copy as concealed. Pastedex can skip them entirely, mask them with dots, hide them from search or delete them automatically after a time you choose."),
                 ("accessibility", "Why does Pastedex ask for Accessibility permission?",
@@ -313,6 +313,10 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.9": [
+                    "License keys are now <b>tied to your Mac</b>: a key works on the number of Macs it allows (one by default). Entering a key the first time needs internet; after that the app works offline as usual.",
+                    "Support for license keys <b>with an end date</b>, for testing. <b>Settings → General</b> shows the days left. To switch Macs, click <b>Remove license</b> on the old one and enter the key on the new one.",
+                ],
                 "1.1.8": [
                     "New button on picture items: <b>Paste the text in this picture</b>. Take a screenshot with writing on it and paste the writing as text (accented Vietnamese included).",
                     "When Pastedex does not have the Accessibility permission it needs to paste, it now says so in a dialog, with a button that opens Settings and the steps to fix it, instead of silently not pasting.",
