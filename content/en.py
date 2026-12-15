@@ -313,6 +313,10 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.5": [
+                    "The Pastedex logo, in color, at the top left of the window.",
+                    "A little more space between your copies, so they are easier to tell apart.",
+                ],
                 "1.1.4": [
                     "Pastedex now has its own code signature. If auto-paste stops working after this update, open <b>System Settings → Privacy &amp; Security → Accessibility</b>, remove Pastedex with <b>–</b>, then add it back with <b>+</b> (<a href=\"{link_help_auto_paste}\">step-by-step guide</a>).",
                     "Your history, settings and license key stay as they are.",

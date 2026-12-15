@@ -311,6 +311,10 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.5": [
+                    "Logo Pastedex có màu ở góc trên bên trái cửa sổ.",
+                    "Các mục đã sao chép cách nhau thoáng hơn, dễ phân biệt.",
+                ],
                 "1.1.4": [
                     "Pastedex có chữ ký riêng. Nếu tự động dán ngừng chạy sau bản cập nhật này, hãy mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Trợ năng</b>, bấm <b>–</b> để xóa Pastedex rồi bấm <b>+</b> để thêm lại (<a href=\"{link_help_auto_paste}\">xem hướng dẫn</a>).",
                     "Lịch sử, thiết lập và mã bản quyền của bạn được giữ nguyên.",
