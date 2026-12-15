@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- RELEASES -->
     <item>
+      <title>1.1.8</title>
+      <pubDate>Tue, 15 Dec 2026 15:32:44 +0000</pubDate>
+      <sparkle:version>202612152232</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Paste the text in a picture, and a clear warning when auto-paste lacks permission.]]></description>
+      <enclosure url="https://github.com/bankhoahoc66662-web/pastedex/releases/download/v1.1.8/Pastedex-1.1.8.zip" type="application/octet-stream" sparkle:edSignature="D5iQnKHjX/bJyMbcRckMlmPyJy11l1NLr4dExK7TA7tEvFZaBaXPaD/6GOqfcLSgQa9Jxi9p49MSFE0YO+6ECw==" length="8327263"/>
+    </item>
+    <item>
       <title>1.1.7</title>
       <pubDate>Tue, 15 Dec 2026 15:03:53 +0000</pubDate>
       <sparkle:version>202612152203</sparkle:version>
