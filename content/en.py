@@ -313,6 +313,9 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.6": [
+                    "New <b>Paste as plain text</b> button on every copy that has formatting (bold, lists, font sizes…): it pastes just the text.",
+                ],
                 "1.1.5": [
                     "The Pastedex logo, in color, at the top left of the window.",
                     "A little more space between your copies, so they are easier to tell apart.",

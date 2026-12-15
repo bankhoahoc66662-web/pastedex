@@ -311,6 +311,9 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.6": [
+                    "Nút mới <b>Dán dạng văn bản thuần</b> trên mỗi mục có định dạng (chữ đậm, danh sách, cỡ chữ…): dán đúng phần chữ, không kèm định dạng.",
+                ],
                 "1.1.5": [
                     "Logo Pastedex có màu ở góc trên bên trái cửa sổ.",
                     "Các mục đã sao chép cách nhau thoáng hơn, dễ phân biệt.",
