@@ -313,6 +313,9 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.10": [
+                    "Fixed the copy time on each item always saying <b>now</b>. The label now keeps up (\"5 minutes ago\", \"2 hours ago\", \"yesterday\") and is refreshed every time you open the panel.",
+                ],
                 "1.1.9": [
                     "License keys are now <b>tied to your Mac</b>: a key works on the number of Macs it allows (one by default). Entering a key the first time needs internet; after that the app works offline as usual.",
                     "Support for license keys <b>with an end date</b>, for testing. <b>Settings → General</b> shows the days left. To switch Macs, click <b>Remove license</b> on the old one and enter the key on the new one.",

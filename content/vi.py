@@ -311,6 +311,9 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.10": [
+                    "Sửa lỗi giờ copy trên mỗi mục luôn hiện <b>bây giờ</b>. Giờ nhãn tự cập nhật (\"5 phút trước\", \"2 giờ trước\", \"Hôm qua\") và được làm mới mỗi lần bạn mở bảng.",
+                ],
                 "1.1.9": [
                     "Mã bản quyền mới giờ <b>gắn với máy</b>: mỗi mã dùng cho một máy Mac (mặc định). Lần nhập mã đầu tiên cần có mạng, sau đó app chạy bình thường không cần mạng.",
                     "Có thêm mã bản quyền <b>có thời hạn</b>, dùng để cho người khác thử. Số ngày còn lại hiện trong <b>Thiết lập → Cài đặt chung</b>. Đổi máy thì bấm <b>Gỡ mã bản quyền</b> ở máy cũ, rồi nhập mã vào máy mới.",
