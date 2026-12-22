@@ -313,6 +313,9 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.11": [
+                    "The copy time on each item is more precise in the first minute: <b>now</b>, then <b>10s ago</b>, <b>20s ago</b>... From one minute on it still reads \"5 minutes ago\", \"2 hours ago\", \"yesterday\".",
+                ],
                 "1.1.10": [
                     "Fixed the copy time on each item always saying <b>now</b>. The label now keeps up (\"5 minutes ago\", \"2 hours ago\", \"yesterday\") and is refreshed every time you open the panel.",
                 ],

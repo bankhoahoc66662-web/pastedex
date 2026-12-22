@@ -311,6 +311,9 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.11": [
+                    "Giờ copy trên mỗi mục chi tiết hơn trong phút đầu: <b>bây giờ</b>, rồi <b>10s trước</b>, <b>20s trước</b>... Từ 1 phút trở đi vẫn là \"5 phút trước\", \"2 giờ trước\", \"Hôm qua\".",
+                ],
                 "1.1.10": [
                     "Sửa lỗi giờ copy trên mỗi mục luôn hiện <b>bây giờ</b>. Giờ nhãn tự cập nhật (\"5 phút trước\", \"2 giờ trước\", \"Hôm qua\") và được làm mới mỗi lần bạn mở bảng.",
                 ],
