@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- RELEASES -->
     <item>
+      <title>1.1.11</title>
+      <pubDate>Tue, 22 Dec 2026 13:12:52 +0000</pubDate>
+      <sparkle:version>202612222012</sparkle:version>
+      <sparkle:shortVersionString>1.1.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Count seconds in the copy time on each card]]></description>
+      <enclosure url="https://github.com/bankhoahoc66662-web/pastedex/releases/download/v1.1.11/Pastedex-1.1.11.zip" type="application/octet-stream" sparkle:edSignature="z0pj6QHWXVs0IBFzMWaXAt3D43A6O8hxujEBNn2S3YjWOIjekLMalDaWiDdXzQX7G3ANt7PsTZOpfMYn6LrJAg==" length="8432570"/>
+    </item>
+    <item>
       <title>1.1.10</title>
       <pubDate>Tue, 22 Dec 2026 12:33:03 +0000</pubDate>
       <sparkle:version>202612221932</sparkle:version>
