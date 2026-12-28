@@ -93,7 +93,7 @@ T = {
                     ("search", "Finds it as you type", "Exact, fuzzy or regular-expression search with highlighted matches. Even the text inside screenshots is searchable."),
                     ("pin", "Pin what matters", "Keep addresses, snippets and replies at the top, each with its own keyboard shortcut."),
                     ("cards", "Text, links, images and files", "Every item shows the app it came from and when you copied it, with a full preview one key away."),
-                    ("lock", "Private by design", "Your history never leaves your Mac. No account, no cloud, no tracking."),
+                    ("lock", "Private by design", "Your history never leaves your Mac. No account, no cloud."),
                     ("paste", "Pastes where you type", "Turn on auto-paste and your pick goes straight into the app you are using, with or without formatting."),
                 ],
             },
@@ -158,7 +158,7 @@ T = {
                     "title": "Private and under your control",
                     "lead": "You decide what Pastedex remembers, and none of it leaves your Mac.",
                     "items": [
-                        ("lock", "Stays on your Mac", "Your history is stored on your Mac only. There is no account, no sync and no analytics."),
+                        ("lock", "Stays on your Mac", "Your history is stored on your Mac only. There is no account and no sync."),
                         ("key", "Careful with passwords", "Passwords that apps such as 1Password or Bitwarden mark as concealed can be skipped, masked, hidden from search or deleted after 15 minutes, an hour, a day or a week."),
                         ("filter", "Ignore apps and patterns", "Tell Pastedex to ignore certain apps, certain kinds of content, or any text that matches a regular expression."),
                         ("pause", "Pause with one click", "<kbd>⌥</kbd>-click the menu bar icon to pause, or <kbd>⌥⇧</kbd>-click to skip only the next copy. You can also clear the history every time you quit."),
@@ -245,7 +245,7 @@ T = {
             "requirements": [
                 "macOS {min_os} Sonoma or later",
                 "A Mac with Apple silicon or an Intel processor",
-                "An internet connection only to check for updates, to ask whether Pastedex is free and to confirm a license key",
+                "Works offline: an internet connection is only needed for updates and to enter a license key",
             ],
             "other": "Need an older version?",
             "all_versions": "All releases on GitHub",
@@ -281,7 +281,7 @@ T = {
                 ("lost-key", "I lost my license key. What can I do?",
                  "Email {contact} with the name or email address you used to buy Pastedex, and you'll get your key again."),
                 ("privacy", "Does Pastedex send my clipboard anywhere?",
-                 "No. Your history is stored only on your Mac. Pastedex goes online only to check for updates, to ask whether it is free right now and, if your license key is tied to your Mac, to confirm it. The requests carry no more than the key and an anonymous code for your Mac (the free check carries neither), and nothing you copied."),
+                 "No. Your history is stored only on your Mac. Pastedex goes online only to check for updates, to ask whether it is free right now, to count the Macs in use anonymously (you can turn this off in Preferences) and, if you have a license key, to confirm it. Nothing you copied is ever sent."),
                 ("passwords", "What about the passwords I copy?",
                  "Password managers mark the passwords you copy as concealed. Pastedex can skip them entirely, mask them with dots, hide them from search or delete them automatically after a time you choose."),
                 ("accessibility", "Why does Pastedex ask for Accessibility permission?",
@@ -314,6 +314,10 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.13": [
+                    "New <b>anonymous count of the Macs in use</b>, so the author can tell whether the app is useful. It sends only a random code, the Pastedex version and the macOS version, at most once a day. You can turn it off in <b>Preferences → General</b>.",
+                    "Fixed some texts that showed wrongly in 39 languages, for example under Sounds and License in Preferences.",
+                ],
                 "1.1.12": [
                     "Pastedex is now <b>free</b>: no license key and no time limit.",
                 ],

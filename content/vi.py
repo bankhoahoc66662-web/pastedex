@@ -91,7 +91,7 @@ T = {
                     ("search", "Gõ tới đâu, thấy tới đó", "Kết quả hiện ngay khi bạn gõ, chữ khớp được tô sáng. Chữ nằm trong ảnh chụp màn hình cũng tìm được."),
                     ("pin", "Ghim những thứ hay dùng", "Địa chỉ, email, câu trả lời mẫu cho khách: ghim lại để luôn nằm trên cùng, mỗi mục một phím tắt riêng."),
                     ("cards", "Chữ, link, ảnh, file đều nhớ", "Mỗi mục ghi rõ copy từ app nào, lúc nào. Bấm một phím để xem đầy đủ trước khi dán."),
-                    ("lock", "Dữ liệu ở lại trên máy bạn", "Lịch sử chỉ lưu trên máy Mac của bạn. Không cần tài khoản, không đám mây, không theo dõi."),
+                    ("lock", "Dữ liệu ở lại trên máy bạn", "Lịch sử chỉ lưu trên máy Mac của bạn. Không cần tài khoản, không đám mây."),
                     ("paste", "Dán thẳng vào chỗ đang gõ", "Chọn một mục là nó được dán luôn vào app bạn đang dùng. Không muốn kèm định dạng thì dán dạng chữ thuần."),
                 ],
             },
@@ -156,7 +156,7 @@ T = {
                     "title": "Riêng tư, và bạn là người quyết định",
                     "lead": "Bạn chọn Pastedex được nhớ gì. Không có gì rời khỏi máy Mac của bạn.",
                     "items": [
-                        ("lock", "Chỉ nằm trên máy Mac", "Lịch sử chỉ lưu trên máy của bạn. Không tài khoản, không đồng bộ, không thu thập dữ liệu về cách bạn dùng."),
+                        ("lock", "Chỉ nằm trên máy Mac", "Lịch sử chỉ lưu trên máy của bạn. Không tài khoản, không đồng bộ."),
                         ("key", "Cẩn thận với mật khẩu", "Mật khẩu mà 1Password, Bitwarden… đánh dấu là bí mật có thể bị bỏ qua, che đi, ẩn khỏi tìm kiếm, hoặc tự xóa sau 15 phút, 1 giờ, 1 ngày hay 1 tuần."),
                         ("filter", "Chặn theo app và theo mẫu", "Bảo Pastedex bỏ qua một số app, một số loại nội dung, hoặc chữ khớp với một biểu thức chính quy."),
                         ("pause", "Tạm dừng bằng một cú bấm", "Giữ <kbd>⌥</kbd> và bấm biểu tượng trên thanh menu để tạm dừng. Giữ <kbd>⌥⇧</kbd> để chỉ bỏ qua lần copy kế tiếp. Bạn cũng có thể cho lịch sử tự xóa mỗi khi thoát app."),
@@ -243,7 +243,7 @@ T = {
             "requirements": [
                 "macOS {min_os} (Sonoma) trở lên",
                 "Máy Mac chip Apple hoặc chip Intel",
-                "Cần mạng khi kiểm tra bản cập nhật, hỏi trạng thái miễn phí và nhập mã bản quyền lần đầu",
+                "Dùng được khi không có mạng, chỉ cần mạng để cập nhật và nhập mã bản quyền",
             ],
             "other": "Cần bản cũ hơn?",
             "all_versions": "Xem tất cả phiên bản trên GitHub",
@@ -279,7 +279,7 @@ T = {
                 ("lost-key", "Tôi làm mất mã bản quyền thì sao?",
                  "Gửi email tới {contact} kèm tên hoặc email bạn đã dùng khi mua, tác giả sẽ gửi lại mã cho bạn."),
                 ("privacy", "Pastedex có gửi nội dung bảng nhớ tạm đi đâu không?",
-                 "Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật, hỏi xem app có đang miễn phí không và, nếu mã bản quyền của bạn gắn với máy, để xác nhận mã. Chỉ lần xác nhận mã mới gửi mã bản quyền và một mã ẩn danh của máy Mac (lần hỏi miễn phí không gửi gì thêm), không bao giờ có thứ gì bạn đã sao chép."),
+                 "Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật, hỏi xem app có đang miễn phí không, đếm số máy đang dùng một cách ẩn danh (tắt được trong Thiết lập) và, nếu bạn có mã bản quyền, để xác nhận mã. Không lần nào gửi thứ bạn đã sao chép."),
                 ("passwords", "Còn mật khẩu tôi sao chép thì sao?",
                  "Trình quản lý mật khẩu (1Password, Bitwarden…) đánh dấu mật khẩu bạn copy là thông tin bí mật. Với những mục đó, Pastedex có thể bỏ qua hẳn, che bằng dấu chấm, ẩn khỏi tìm kiếm hoặc tự xóa sau một khoảng thời gian bạn chọn."),
                 ("accessibility", "Vì sao Pastedex xin quyền Trợ năng?",
@@ -312,6 +312,10 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.13": [
+                    "Thêm <b>đếm số máy đang dùng, ẩn danh</b>, để tác giả biết app có hữu ích không. Chỉ gửi một mã ngẫu nhiên, phiên bản Pastedex và phiên bản macOS, mỗi ngày nhiều nhất một lần. Tắt được trong <b>Thiết lập → Cài đặt chung</b>.",
+                    "Sửa lỗi một số dòng chữ hiện sai ở 39 ngôn ngữ, ví dụ phần Âm thanh và Bản quyền trong Thiết lập.",
+                ],
                 "1.1.12": [
                     "Pastedex giờ <b>miễn phí</b>: không cần mã bản quyền, không giới hạn thời gian dùng.",
                 ],
