@@ -182,6 +182,7 @@ T = {
             "h1": "Một mức giá, trả một lần",
             "lead": "Dùng thử đủ mọi tính năng trong 14 ngày. Thấy hợp thì mua một lần, dùng lâu dài.",
             "plan": {
+                "amount": "",  # empty: the price; the FREE wording puts "Free" here
                 "once": "trả một lần",
                 "local": "≈ 179.000₫",
                 "includes": [
@@ -242,7 +243,7 @@ T = {
             "requirements": [
                 "macOS {min_os} (Sonoma) trở lên",
                 "Máy Mac chip Apple hoặc chip Intel",
-                "Cần mạng khi kiểm tra bản cập nhật và khi nhập mã bản quyền lần đầu",
+                "Cần mạng khi kiểm tra bản cập nhật, hỏi trạng thái miễn phí và nhập mã bản quyền lần đầu",
             ],
             "other": "Cần bản cũ hơn?",
             "all_versions": "Xem tất cả phiên bản trên GitHub",
@@ -278,7 +279,7 @@ T = {
                 ("lost-key", "Tôi làm mất mã bản quyền thì sao?",
                  "Gửi email tới {contact} kèm tên hoặc email bạn đã dùng khi mua, tác giả sẽ gửi lại mã cho bạn."),
                 ("privacy", "Pastedex có gửi nội dung bảng nhớ tạm đi đâu không?",
-                 "Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật và, nếu mã bản quyền của bạn gắn với máy, để xác nhận mã. Những lần đó chỉ gửi mã bản quyền và một mã ẩn danh của máy Mac, không có bất cứ thứ gì bạn đã sao chép."),
+                 "Không. Lịch sử chỉ lưu trên máy Mac của bạn. Pastedex chỉ kết nối mạng để kiểm tra bản cập nhật, hỏi xem app có đang miễn phí không và, nếu mã bản quyền của bạn gắn với máy, để xác nhận mã. Chỉ lần xác nhận mã mới gửi mã bản quyền và một mã ẩn danh của máy Mac (lần hỏi miễn phí không gửi gì thêm), không bao giờ có thứ gì bạn đã sao chép."),
                 ("passwords", "Còn mật khẩu tôi sao chép thì sao?",
                  "Trình quản lý mật khẩu (1Password, Bitwarden…) đánh dấu mật khẩu bạn copy là thông tin bí mật. Với những mục đó, Pastedex có thể bỏ qua hẳn, che bằng dấu chấm, ẩn khỏi tìm kiếm hoặc tự xóa sau một khoảng thời gian bạn chọn."),
                 ("accessibility", "Vì sao Pastedex xin quyền Trợ năng?",
@@ -311,6 +312,9 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.12": [
+                    "Pastedex giờ <b>miễn phí</b>: không cần mã bản quyền, không giới hạn thời gian dùng.",
+                ],
                 "1.1.11": [
                     "Giờ copy trên mỗi mục chi tiết hơn trong phút đầu: <b>bây giờ</b>, rồi <b>10s trước</b>, <b>20s trước</b>... Từ 1 phút trở đi vẫn là \"5 phút trước\", \"2 giờ trước\", \"Hôm qua\".",
                 ],
@@ -376,5 +380,74 @@ T = {
             "h1": "Copy và dán nhanh hơn trên Mac",
             "lead": "Những mẹo dùng được ngay về bảng nhớ tạm trên Mac, dù bạn có dùng Pastedex hay không.",
         },
+    },
+}
+
+# Chế độ miễn phí (FREE_MODE trong build.py): trang web không nói giá, không nói chuyện bán. Khi
+# sau này tính chuyện bán, đặt FREE_MODE = False trong build.py và viết lại những chỗ này.
+FREE = {
+    "ui": {
+        "download_trial": "Tải về miễn phí",
+        "nav": {"pricing": "Miễn phí"},
+        "footer_links": {"pricing": "Miễn phí"},
+        "cta_band": {
+            "title": "Dùng Pastedex miễn phí",
+            "text": "Không cần tài khoản, không cần thẻ. Tải về, copy như mọi khi và xem lịch sử của bạn tự đầy lên.",
+            "price": "Miễn phí, không cần tài khoản",
+        },
+    },
+    "pages": {
+        "home": {
+            "description": "Pastedex nhớ mọi thứ bạn đã copy trên Mac: chữ, link, ảnh, file. Gõ vài chữ là tìm lại và dán được ngay. Dữ liệu chỉ nằm trên máy bạn. Miễn phí.",
+            "price_button": "Miễn phí hoàn toàn",
+            "meta": ["Cần macOS {min_os} trở lên", "Chạy trên chip Apple và Intel", "Không cần tài khoản hay thẻ"],
+            "pricing": {
+                "title": "Miễn phí, đủ mọi tính năng",
+                "text": "Pastedex miễn phí và có đủ mọi tính năng, không cần tài khoản hay mã bản quyền. Bạn dùng và góp ý giúp để app ngày càng tốt hơn.",
+                "more": "Xem chi tiết",
+            },
+        },
+        "pricing": {
+            "title": "Miễn phí — Pastedex cho Mac",
+            "description": "Pastedex miễn phí: đủ mọi tính năng, không cần tài khoản và không giới hạn thời gian.",
+            "eyebrow": "Miễn phí",
+            "h1": "Pastedex miễn phí",
+            "lead": "Đủ mọi tính năng, không cần tài khoản, không giới hạn thời gian.",
+            "plan": {
+                "amount": "Miễn phí",
+                "once": "",
+                "local": "",
+                "includes": [
+                    "Đủ mọi tính năng, không bản \"cắt bớt\"",
+                    "Không cần mã bản quyền, không cần tài khoản",
+                    "Cập nhật miễn phí",
+                    "Hỗ trợ trực tiếp từ tác giả qua email",
+                ],
+                "buy": "",
+                "note": "",
+            },
+            "compare": {"title": "", "cols": ["", ""], "rows": []},
+            "callout": "Gặp lỗi hay có ý tưởng gì, cứ gửi email tới {contact}. Chính tác giả sẽ đọc, và Pastedex tốt lên nhờ những góp ý đó.",
+            "faq_title": "Câu hỏi thường gặp",
+            "faq_ids": ["trial", "subscription", "buy", "updates"],
+        },
+        "download": {
+            "title": "Tải Pastedex cho Mac — Miễn phí",
+            "description": "Tải Pastedex, lịch sử copy và dán cho Mac. Miễn phí, không cần tài khoản. Cài đặt chưa tới một phút trên macOS 14 trở lên.",
+            "lead": "Miễn phí. Không cần tài khoản, email hay thẻ thanh toán.",
+        },
+        "faq": {
+            "groups": [("Miễn phí và bản quyền", g[1]) if i == 1 else g for i, g in enumerate(T["pages"]["faq"]["groups"])],
+        },
+    },
+    "faq": {
+        "trial": ("Pastedex có miễn phí không?",
+                  "Có. Pastedex miễn phí, đủ mọi tính năng, không cần tài khoản, không cần mã bản quyền và không giới hạn thời gian."),
+        "subscription": ("Pastedex có phải trả tiền hằng tháng không?",
+                         "Không. Pastedex miễn phí, không có thuê bao."),
+        "buy": ("Tôi có cần mua Pastedex không?",
+                "Không, Pastedex miễn phí. Bạn chỉ cần tải về và dùng."),
+        "updates": ("Cập nhật có mất phí không?",
+                    "Không. Pastedex tự kiểm tra bản mới và bạn chỉ cần bấm cài đặt."),
     },
 }

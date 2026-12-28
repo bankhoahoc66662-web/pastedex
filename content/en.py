@@ -184,6 +184,7 @@ T = {
             "h1": "Simple, honest pricing",
             "lead": "Try everything free for 14 days. If you like it, pay once and keep it.",
             "plan": {
+                "amount": "",  # empty: the price; the FREE wording puts "Free" here
                 "once": "one-time payment",
                 "local": "",
                 "includes": [
@@ -244,7 +245,7 @@ T = {
             "requirements": [
                 "macOS {min_os} Sonoma or later",
                 "A Mac with Apple silicon or an Intel processor",
-                "An internet connection only to check for updates and to confirm a license key",
+                "An internet connection only to check for updates, to ask whether Pastedex is free and to confirm a license key",
             ],
             "other": "Need an older version?",
             "all_versions": "All releases on GitHub",
@@ -280,7 +281,7 @@ T = {
                 ("lost-key", "I lost my license key. What can I do?",
                  "Email {contact} with the name or email address you used to buy Pastedex, and you'll get your key again."),
                 ("privacy", "Does Pastedex send my clipboard anywhere?",
-                 "No. Your history is stored only on your Mac. Pastedex goes online only to check for updates and, if your license key is tied to your Mac, to confirm it. Those requests carry the key and an anonymous code for your Mac, and nothing you copied."),
+                 "No. Your history is stored only on your Mac. Pastedex goes online only to check for updates, to ask whether it is free right now and, if your license key is tied to your Mac, to confirm it. The requests carry no more than the key and an anonymous code for your Mac (the free check carries neither), and nothing you copied."),
                 ("passwords", "What about the passwords I copy?",
                  "Password managers mark the passwords you copy as concealed. Pastedex can skip them entirely, mask them with dots, hide them from search or delete them automatically after a time you choose."),
                 ("accessibility", "Why does Pastedex ask for Accessibility permission?",
@@ -313,6 +314,9 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.12": [
+                    "Pastedex is now <b>free</b>: no license key and no time limit.",
+                ],
                 "1.1.11": [
                     "The copy time on each item is more precise in the first minute: <b>now</b>, then <b>10s ago</b>, <b>20s ago</b>... From one minute on it still reads \"5 minutes ago\", \"2 hours ago\", \"yesterday\".",
                 ],
@@ -378,5 +382,74 @@ T = {
             "h1": "Copy and paste smarter on your Mac",
             "lead": "Practical tips about the Mac clipboard, whether you use Pastedex or not.",
         },
+    },
+}
+
+# Free mode (FREE_MODE in build.py): the site says nothing about prices or selling. When selling is
+# discussed later, set FREE_MODE = False in build.py and write these parts again.
+FREE = {
+    "ui": {
+        "download_trial": "Download for free",
+        "nav": {"pricing": "Free"},
+        "footer_links": {"pricing": "Free"},
+        "cta_band": {
+            "title": "Use Pastedex for free",
+            "text": "No account, no card. Download it, copy as usual and watch your history fill up.",
+            "price": "Free, no account",
+        },
+    },
+    "pages": {
+        "home": {
+            "description": "Pastedex keeps everything you copy on your Mac. Search, pin and paste any text, link or image in a second. Private, fast and native. Free.",
+            "price_button": "Completely free",
+            "meta": ["macOS {min_os} or later", "Apple silicon and Intel", "No account or card needed"],
+            "pricing": {
+                "title": "Free. Every feature.",
+                "text": "Pastedex is free and has every feature, with no account and no license key. Use it and tell us what to improve, so it keeps getting better.",
+                "more": "Learn more",
+            },
+        },
+        "pricing": {
+            "title": "Free — Pastedex for Mac",
+            "description": "Pastedex is free: every feature, no account and no time limit.",
+            "eyebrow": "Free",
+            "h1": "Pastedex is free",
+            "lead": "Every feature, no account, no time limit.",
+            "plan": {
+                "amount": "Free",
+                "once": "",
+                "local": "",
+                "includes": [
+                    "Every feature, nothing held back",
+                    "No license key and no account",
+                    "Free updates",
+                    "Support straight from the author by email",
+                ],
+                "buy": "",
+                "note": "",
+            },
+            "compare": {"title": "", "cols": ["", ""], "rows": []},
+            "callout": "Found a bug or have an idea? Email {contact}. The author reads every message, and Pastedex gets better because of them.",
+            "faq_title": "Frequently asked questions",
+            "faq_ids": ["trial", "subscription", "buy", "updates"],
+        },
+        "download": {
+            "title": "Download Pastedex for Mac — Free",
+            "description": "Download Pastedex, the clipboard manager for Mac. Free, no account needed. Install it in under a minute on macOS 14 or later.",
+            "lead": "Free. No account, no email address, no credit card.",
+        },
+        "faq": {
+            "groups": [("Free and licenses", g[1]) if i == 1 else g for i, g in enumerate(T["pages"]["faq"]["groups"])],
+        },
+    },
+    "faq": {
+        "trial": ("Is Pastedex free?",
+                  "Yes. Pastedex is free, with every feature, no account, no license key and no time limit."),
+        "subscription": ("Is Pastedex a subscription?",
+                         "No. Pastedex is free and has no subscription."),
+        "buy": ("Do I have to buy Pastedex?",
+                "No, Pastedex is free. Download it and start using it."),
+        "updates": ("Are updates free?",
+                    "Yes. Pastedex checks for new versions on its own and you just click to install."),
     },
 }

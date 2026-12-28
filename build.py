@@ -37,6 +37,9 @@ REPO = "https://github.com/bankhoahoc66662-web/pastedex"
 DOWNLOAD = REPO + "/releases/latest/download/Pastedex.dmg"
 RELEASES = REPO + "/releases"
 PRICE_USD = "6.99"
+# True while Pastedex is free (the free mode switch on the admin page): pages say so and show the price
+# as a plan. Set to False when selling starts. Each language file has a FREE dict with the wording.
+FREE_MODE = True
 OWNER = "Lâm Dũng"
 LANGUAGES = ["en", "vi", "zh"]  # the first one is served at the site root
 CONTACT_FILE = "contact.txt"
@@ -133,9 +136,31 @@ def load_language(name):
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     t = module.T
+    if FREE_MODE:
+        apply_free_mode(t, module.FREE)
     t["file"] = name
     t["prefix"] = f"{t['dir']}/" if t["dir"] else ""
     return t
+
+
+def apply_free_mode(t, free):
+    """Replaces the wording that differs while Pastedex is free (the FREE dict of the language file)."""
+    def merge(target, changes, where):
+        for key, value in changes.items():
+            if key not in target:
+                raise SystemExit(f"FREE.{where}{key} does not exist in the text")
+            if isinstance(value, dict):
+                merge(target[key], value, f"{where}{key}.")
+            else:
+                target[key] = value
+
+    merge(t, {k: v for k, v in free.items() if k != "faq"}, "")
+    answers = t["pages"]["faq"]["all"]
+    for faq_id, (question, answer) in free.get("faq", {}).items():
+        positions = [i for i, item in enumerate(answers) if item[0] == faq_id]
+        if len(positions) != 1:
+            raise SystemExit(f"FREE.faq.{faq_id}: no such question")
+        answers[positions[0]] = (faq_id, question, answer)
 
 
 def compare_keys(base, other, where):
@@ -418,7 +443,7 @@ def app_jsonld(page):
         "operatingSystem": f"macOS {latest['min_os'].split('.')[0]} or later",
         "applicationCategory": "UtilitiesApplication", "softwareVersion": latest["version"],
         "downloadUrl": DOWNLOAD, "datePublished": latest["date"].isoformat(),
-        "offers": {"@type": "Offer", "price": PRICE_USD, "priceCurrency": "USD"},
+        "offers": {"@type": "Offer", "price": "0" if FREE_MODE else PRICE_USD, "priceCurrency": "USD"},
         "author": author,
     }
 
@@ -567,8 +592,8 @@ def render_home(page):
           <a class="link-arrow" href="{page.link(PAGES['pricing'])}">{esc(p['pricing']['more'])}{icon('arrow')}</a>
         </div>
         <div class="card plan">
-          <div class="price-line"><span class="amount">${PRICE_USD}</span><span class="once">{esc(plan['once'])}</span></div>
-          <p class="local">{esc(plan['local'])}</p>
+          <div class="price-line{' word' if plan['amount'] else ''}"><span class="amount">{esc(plan['amount'] or '$' + PRICE_USD)}</span><span class="once">{esc(plan['once'])}</span></div>
+          {f'<p class="local">{esc(plan["local"])}</p>' if plan['local'] else ''}
           {checks(plan['includes'][:4], v)}
           <a class="btn primary block" href="{page.link(PAGES['download'])}?start">{icon('download')}{esc(ui['download_trial'])}</a>
         </div>
@@ -617,27 +642,36 @@ def render_pricing(page):
     crumbs, crumbs_ld = breadcrumbs(page, [(ui["nav"]["pricing"], None)])
     rows = "".join(f'<tr><th scope="row">{esc(r[0])}</th><td>{r[1]}</td><td>{r[2]}</td></tr>' for r in p["compare"]["rows"])
     faq_items = [item for item in t["pages"]["faq"]["all"] if item[0] in p["faq_ids"]]
-    main = f"""    <div class="wrap">{crumbs}</div>
-{page_head(p['eyebrow'], p['h1'], p['lead'], narrow=False)}
-    <section class="section tight">
-      <div class="wrap pricing-grid">
-        <div class="card plan featured">
-          <div class="plan-name">Pastedex</div>
-          <div class="price-line"><span class="amount">${PRICE_USD}</span><span class="once">{esc(plan['once'])}</span></div>
-          <p class="local">{esc(plan['local'])}</p>
-          {checks(plan['includes'], v)}
-          <a class="btn primary block" aria-disabled="true" role="link">{esc(plan['buy'])}</a>
-          <a class="btn ghost block" href="{page.link(PAGES['download'])}?start">{icon('download')}{esc(ui['download_trial'])}</a>
-          <p class="fine">{esc(plan['note'])}</p>
-        </div>
-        <div class="plan-side">
+    local_line = f"""<p class="local">{esc(plan['local'])}</p>""" if plan["local"] else ""
+    note_line = f"""<p class="fine">{esc(plan['note'])}</p>""" if plan["note"] else ""
+    if p["compare"]["rows"]:
+        side = f"""<div class="plan-side">
           <h2 class="h3">{esc(p['compare']['title'])}</h2>
           <div class="table-wrap"><table class="table">
             <thead><tr><th></th><th scope="col">{esc(p['compare']['cols'][0])}</th><th scope="col">{esc(p['compare']['cols'][1])}</th></tr></thead>
             <tbody>{rows}</tbody>
           </table></div>
           <div class="callout">{icon('tag')}<p>{fill(p['callout'], **v)}</p></div>
+        </div>"""
+    else:
+        # Nothing to compare (free mode): the card alone, and the note under it.
+        side = f"""<div class="plan-side"><div class="callout">{icon('tag')}<p>{fill(p['callout'], **v)}</p></div></div>"""
+    # No "Buy" button while the plan has none (free mode).
+    buy_button = f"""<a class="btn primary block" aria-disabled="true" role="link">{esc(plan['buy'])}</a>""" if plan["buy"] else ""
+    main = f"""    <div class="wrap">{crumbs}</div>
+{page_head(p['eyebrow'], p['h1'], p['lead'], narrow=False)}
+    <section class="section tight">
+      <div class="wrap pricing-grid">
+        <div class="card plan featured">
+          <div class="plan-name">Pastedex</div>
+          <div class="price-line{' word' if plan['amount'] else ''}"><span class="amount">{esc(plan['amount'] or '$' + PRICE_USD)}</span><span class="once">{esc(plan['once'])}</span></div>
+          {local_line}
+          {checks(plan['includes'], v)}
+          {buy_button}
+          <a class="btn {'ghost' if plan['buy'] else 'primary'} block" href="{page.link(PAGES['download'])}?start">{icon('download')}{esc(ui['download_trial'])}</a>
+          {note_line}
         </div>
+        {side}
       </div>
     </section>
     <section class="section soft">

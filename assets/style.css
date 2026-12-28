@@ -276,6 +276,9 @@ ol.numbered li { margin-bottom: 8px; }
 .price-line { display: flex; align-items: baseline; gap: 10px; margin-top: 6px; }
 .price-line .amount { font-size: 54px; font-weight: 800; letter-spacing: -0.03em; color: var(--heading); line-height: 1.05; }
 .price-line .once { color: var(--muted); font-size: 15.5px; }
+/* A word instead of a number ("Free"): smaller, and the note under it, not beside it. */
+.price-line.word { flex-wrap: wrap; gap: 0 12px; margin-bottom: 18px; }
+.price-line.word .amount { font-size: 40px; white-space: nowrap; }
 .local { color: var(--muted); font-size: 15px; min-height: 1.3em; margin: 4px 0 20px; }
 .plan .fine { margin: 14px 0 0; text-align: center; }
 .callout { display: flex; gap: 14px; align-items: flex-start; margin-top: 24px; padding: 18px 20px; border-radius: 14px;
@@ -427,6 +430,7 @@ ol.numbered li { margin-bottom: 8px; }
   .privacy-panel { padding: 32px 22px; border-radius: 22px; }
   .plan { padding: 26px 22px; }
   .price-line .amount { font-size: 46px; }
+  .price-line.word .amount { font-size: 36px; }
   .lang-menu summary span { display: none; }
 }
 

@@ -181,6 +181,7 @@ T = {
             "h1": "简单、透明的价格",
             "lead": "全部功能免费试用 14 天。喜欢的话，一次付费，永久使用。",
             "plan": {
+                "amount": "",  # empty: the price; the FREE wording puts "Free" here
                 "once": "一次买断",
                 "local": "约 ¥49",
                 "includes": [
@@ -241,7 +242,7 @@ T = {
             "requirements": [
                 "macOS {min_os} Sonoma 或更高版本",
                 "搭载 Apple 芯片或 Intel 处理器的 Mac",
-                "仅在检查更新和确认许可证密钥时需要联网",
+                "仅在检查更新、询问是否免费和确认许可证密钥时需要联网",
             ],
             "other": "需要旧版本？",
             "all_versions": "在 GitHub 上查看所有版本",
@@ -277,7 +278,7 @@ T = {
                 ("lost-key", "许可证密钥丢了怎么办？",
                  "请发送邮件至 {contact}，并附上购买时使用的姓名或邮箱，我们会重新发送密钥给你。"),
                 ("privacy", "Pastedex 会把我的剪贴板内容发送出去吗？",
-                 "不会。历史记录只保存在你的 Mac 上。Pastedex 只在检查更新，以及（若你的许可证密钥绑定到你的 Mac）确认密钥时联网。这些请求只包含密钥和你 Mac 的匿名代码，不包含任何你复制过的内容。"),
+                 "不会。历史记录只保存在你的 Mac 上。Pastedex 只在检查更新、询问当前是否免费，以及（若你的许可证密钥绑定到你的 Mac）确认密钥时联网。只有确认密钥时才会发送密钥和你 Mac 的匿名代码（询问是否免费时不发送），任何请求都不包含你复制过的内容。"),
                 ("passwords", "我复制的密码怎么处理？",
                  "密码管理器会把你复制的密码标记为隐藏。Pastedex 可以完全跳过它们、用圆点遮挡、不让它们出现在搜索中，或在你选定的时间后自动删除。"),
                 ("accessibility", "为什么 Pastedex 需要辅助功能权限？",
@@ -310,6 +311,9 @@ T = {
             "latest": "最新",
             "all": "在 GitHub 上下载旧版本",
             "notes": {
+                "1.1.12": [
+                    "Pastedex 现在<b>免费</b>：无需许可证密钥，也没有使用时间限制。",
+                ],
                 "1.1.11": [
                     "每个条目的复制时间在第一分钟内更精确：<b>现在</b>，然后是<b>10秒前</b>、<b>20秒前</b>……一分钟之后仍显示“5 分钟前”“2 小时前”“昨天”。",
                 ],
@@ -375,5 +379,74 @@ T = {
             "h1": "在 Mac 上更聪明地复制粘贴",
             "lead": "实用的 Mac 剪贴板技巧，无论你是否使用 Pastedex。",
         },
+    },
+}
+
+# 免费模式（build.py 中的 FREE_MODE）：网站不提价格，也不提发售。以后考虑发售时，把 build.py 里的
+# FREE_MODE 改为 False，并重写这些内容。
+FREE = {
+    "ui": {
+        "download_trial": "免费下载",
+        "nav": {"pricing": "免费"},
+        "footer_links": {"pricing": "免费"},
+        "cta_band": {
+            "title": "免费使用 Pastedex",
+            "text": "无需账户，无需信用卡。下载、像往常一样复制，看着你的历史记录自动充实。",
+            "price": "免费，无需账户",
+        },
+    },
+    "pages": {
+        "home": {
+            "description": "Pastedex 会记住你在 Mac 上复制的一切。一秒内搜索、置顶并重新粘贴文本、链接和图片。私密、快速、轻巧。免费。",
+            "price_button": "完全免费",
+            "meta": ["macOS {min_os} 或更高版本", "支持 Apple 芯片和 Intel", "无需账户或信用卡"],
+            "pricing": {
+                "title": "免费，功能齐全",
+                "text": "Pastedex 免费且功能齐全，无需账户，也无需许可证密钥。欢迎使用并告诉我们哪里可以改进，让它越来越好。",
+                "more": "了解详情",
+            },
+        },
+        "pricing": {
+            "title": "免费 — Pastedex for Mac",
+            "description": "Pastedex 免费：全部功能，无需账户，没有时间限制。",
+            "eyebrow": "免费",
+            "h1": "Pastedex 免费",
+            "lead": "全部功能，无需账户，没有时间限制。",
+            "plan": {
+                "amount": "免费",
+                "once": "",
+                "local": "",
+                "includes": [
+                    "全部功能，没有阉割",
+                    "无需许可证密钥，无需账户",
+                    "免费更新",
+                    "作者通过邮件直接提供支持",
+                ],
+                "buy": "",
+                "note": "",
+            },
+            "compare": {"title": "", "cols": ["", ""], "rows": []},
+            "callout": "发现问题或有想法？请发邮件至 {contact}。作者会阅读每一封邮件，Pastedex 也因此越来越好。",
+            "faq_title": "常见问题",
+            "faq_ids": ["trial", "subscription", "buy", "updates"],
+        },
+        "download": {
+            "title": "下载 Pastedex for Mac — 免费",
+            "description": "下载 Mac 剪贴板管理工具 Pastedex。免费，无需账户。在 macOS 14 或更高版本上一分钟内完成安装。",
+            "lead": "免费。无需账户、邮箱或信用卡。",
+        },
+        "faq": {
+            "groups": [("免费与许可证", g[1]) if i == 1 else g for i, g in enumerate(T["pages"]["faq"]["groups"])],
+        },
+    },
+    "faq": {
+        "trial": ("Pastedex 免费吗？",
+                  "免费。Pastedex 功能齐全，无需账户、无需许可证密钥，也没有时间限制。"),
+        "subscription": ("Pastedex 需要订阅吗？",
+                         "不需要。Pastedex 免费，没有订阅。"),
+        "buy": ("需要购买 Pastedex 吗？",
+                "不需要，Pastedex 免费。下载后即可使用。"),
+        "updates": ("更新需要付费吗？",
+                    "不需要。Pastedex 会自动检查新版本，你只需点按安装。"),
     },
 }
