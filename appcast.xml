@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- RELEASES -->
     <item>
+      <title>1.1.14</title>
+      <pubDate>Tue, 29 Dec 2026 12:56:33 +0000</pubDate>
+      <sparkle:version>202612291955</sparkle:version>
+      <sparkle:shortVersionString>1.1.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Sửa lỗi không hiện ký hiệu ⌘1, ⌘2… và chữ cái của mục đã ghim trên máy Mac chỉ cài bộ gõ tiếng Việt.]]></description>
+      <enclosure url="https://github.com/bankhoahoc66662-web/pastedex/releases/download/v1.1.14/Pastedex-1.1.14.zip" type="application/octet-stream" sparkle:edSignature="QNLm/UVCwzPyDRT1PO1QdTIAGoI82eoOnzzh3FIzwn20apa+nEk+7LmA/goANDZGBPM4x38lhXhf+mb3uBMqAg==" length="8500113"/>
+    </item>
+    <item>
       <title>1.1.13</title>
       <pubDate>Mon, 28 Dec 2026 13:20:44 +0000</pubDate>
       <sparkle:version>202612282019</sparkle:version>
