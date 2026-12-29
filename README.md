@@ -2,7 +2,7 @@
 
 Clipboard manager for Mac — website, downloads and update feed.
 
-- Website: https://www.pastedex.workers.dev/ (Cloudflare), admin page at `/admin/`
+- Website: https://pastedex.com/ (Cloudflare; pages at the older https://www.pastedex.workers.dev/ redirect to it, `/admin` and `/v1/` keep working there), admin page at `/admin/`
 - Copy on GitHub Pages: https://bankhoahoc66662-web.github.io/pastedex/ (keeps serving the update feed)
 - Download: [latest release](https://github.com/bankhoahoc66662-web/pastedex/releases/latest)
 - Update feed for the app: `appcast.xml` (written by `scripts/release.sh` in the app repository)
@@ -40,7 +40,7 @@ Inside articles, `{link_download}`, `{link_help_auto_paste}` (any page or articl
 
 The build checks that every language has the same pages and keys as English, and stops with a list of what is missing. An article can be in only some languages: it is published in those, and its language menu sends the others to the section page. It also writes `sitemap.xml`, `robots.txt`, `404.html` and redirects for old addresses, and removes pages that are no longer generated (listed in `.generated`).
 
-- **New article:** easiest on the admin page (https://www.pastedex.workers.dev/admin/): it is on the website about 5–10 minutes later. By hand: add the file under `content/articles/<lang>/guides/` or `help/` in one or more languages, using the same file name for translations.
+- **New article:** easiest on the admin page (https://pastedex.com/admin/): it is on the website about 5–10 minutes later. By hand: add the file under `content/articles/<lang>/guides/` or `help/` in one or more languages, using the same file name for translations.
 - **New language:** copy `content/en.py` and `content/articles/en`, translate them, and add the file name to `LANGUAGES` in `build.py`.
 - **Release notes:** `scripts/release.sh` rebuilds the site after adding the new version to `appcast.xml`. To show translated notes on the changelog page, add the version to `pages.changelog.notes` in each language file; otherwise the notes from the appcast are shown.
 

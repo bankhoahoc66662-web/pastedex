@@ -69,7 +69,7 @@ T = {
         "search": "Type to search…",
         "items": [
             ("Notes", "⌘1", "2 min ago", "Launch checklist\n• Website copy\n• Screenshots\n• Pricing page", False, False),
-            ("Safari", "⌘2", "5 min ago", "https://bankhoahoc66662-web.github.io/pastedex/", False, False),
+            ("Safari", "⌘2", "5 min ago", "https://pastedex.com/", False, False),
             ("Preview", "⌘3", "1 hour ago", "", True, False),
             ("Mail", "⌘R", "Pinned", "Thanks for reaching out! I'll get back to you within 24 hours.", False, True),
         ],

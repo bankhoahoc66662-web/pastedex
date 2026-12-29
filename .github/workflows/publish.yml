@@ -1,4 +1,4 @@
-# Builds the website and puts it on Cloudflare (https://www.pastedex.workers.dev/).
+# Builds the website and puts it on Cloudflare (https://pastedex.com/).
 #
 # - On every push to main (a release, a change made on a computer).
 # - Every 5 minutes it asks the admin page for articles published there; when there are

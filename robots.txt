@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.pastedex.workers.dev/sitemap.xml
+Sitemap: https://pastedex.com/sitemap.xml

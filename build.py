@@ -31,8 +31,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # The main address of the website (Cloudflare). GitHub Pages serves a copy at
 # https://bankhoahoc66662-web.github.io/pastedex/, where the app's update feed lives;
-# its pages point search engines here. Change SITE once you have your own domain.
-SITE = "https://www.pastedex.workers.dev/"
+# its pages point search engines here.
+SITE = "https://pastedex.com/"
 REPO = "https://github.com/bankhoahoc66662-web/pastedex"
 DOWNLOAD = REPO + "/releases/latest/download/Pastedex.dmg"
 RELEASES = REPO + "/releases"

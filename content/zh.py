@@ -66,7 +66,7 @@ T = {
         "search": "输入以搜索…",
         "items": [
             ("备忘录", "⌘1", "2 分钟前", "发布清单\n• 网站文案\n• 截图\n• 价格页面", False, False),
-            ("Safari", "⌘2", "5 分钟前", "https://bankhoahoc66662-web.github.io/pastedex/zh/", False, False),
+            ("Safari", "⌘2", "5 分钟前", "https://pastedex.com/zh/", False, False),
             ("预览", "⌘3", "1 小时前", "", True, False),
             ("邮件", "⌘R", "已置顶", "感谢你的来信！我会在 24 小时内回复。", False, True),
         ],

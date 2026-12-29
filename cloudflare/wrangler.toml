@@ -1,5 +1,7 @@
-# The website on Cloudflare, at https://www.pastedex.workers.dev/ (account subdomain "pastedex",
-# Worker "www"). The GitHub Action (.github/workflows/publish.yml) deploys it after each build:
+# The website on Cloudflare, at https://pastedex.com/ (Worker "www"). The addresses pastedex.com and
+# www.pastedex.com are set in the dashboard (Worker "www" > Settings > Domains & Routes), because the
+# token of the GitHub Action may only edit Workers. https://www.pastedex.workers.dev/ must stay on:
+# the app talks to it (/v1/). The GitHub Action (.github/workflows/publish.yml) deploys it after each build:
 #   npx wrangler deploy --config cloudflare/wrangler.toml
 # Files listed in ../.assetsignore (sources, tools) are not published.
 name = "www"
@@ -13,8 +15,9 @@ directory = ".."
 binding = "ASSETS"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
-# These paths go to the Worker (and on to pastedex-api) even if a file had the same name.
-run_worker_first = ["/admin", "/admin/*", "/v1/*"]
+# Pages go through the Worker, which sends the other addresses to pastedex.com. Images, styles and
+# scripts are served directly.
+run_worker_first = ["/*", "!/assets/*"]
 
 [[services]]
 binding = "API"

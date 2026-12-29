@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Brings article changes made on the admin page (www.pastedex.workers.dev/admin) into this
+"""Brings article changes made on the admin page (pastedex.com/admin) into this
 repository, for the GitHub Action in .github/workflows/publish.yml. Python 3, no packages.
 
     python3 tools/sync.py fetch          write waiting changes into the repository
