@@ -312,6 +312,9 @@ T = {
             "latest": "Mới nhất",
             "all": "Tải các phiên bản cũ trên GitHub",
             "notes": {
+                "1.1.14": [
+                    "Sửa lỗi <b>không hiện ký hiệu ⌘1, ⌘2…</b> và chữ cái của mục đã ghim trên máy Mac chỉ cài bộ gõ, ví dụ chỉ có tiếng Việt Telex.",
+                ],
                 "1.1.13": [
                     "Thêm <b>đếm số máy đang dùng, ẩn danh</b>, để tác giả biết app có hữu ích không. Chỉ gửi một mã ngẫu nhiên, phiên bản Pastedex và phiên bản macOS, mỗi ngày nhiều nhất một lần. Tắt được trong <b>Thiết lập → Cài đặt chung</b>.",
                     "Sửa lỗi một số dòng chữ hiện sai ở 39 ngôn ngữ, ví dụ phần Âm thanh và Bản quyền trong Thiết lập.",

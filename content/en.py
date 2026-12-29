@@ -314,6 +314,9 @@ T = {
             "latest": "Latest",
             "all": "Download older versions on GitHub",
             "notes": {
+                "1.1.14": [
+                    "Fixed the <b>missing ⌘1, ⌘2… labels</b> and pin letters on Macs that only have an input method installed, such as Vietnamese Telex.",
+                ],
                 "1.1.13": [
                     "New <b>anonymous count of the Macs in use</b>, so the author can tell whether the app is useful. It sends only a random code, the Pastedex version and the macOS version, at most once a day. You can turn it off in <b>Preferences → General</b>.",
                     "Fixed some texts that showed wrongly in 39 languages, for example under Sounds and License in Preferences.",
