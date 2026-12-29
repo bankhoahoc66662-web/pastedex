@@ -1,0 +1,57 @@
+<!--
+title: Mac 无法复制粘贴怎么办？一步步解决
+description: 按了复制却粘贴不出来，或者粘贴出旧内容？按从易到难的顺序排查，包括无法复制到 U 盘和无法从 iPhone 复制的情况。
+nav: 无法复制粘贴
+order: 4
+published: 2026-12-29
+updated: 2026-12-29
+-->
+<p>按了 <kbd>⌘C</kbd> 再按 <kbd>⌘V</kbd>，却什么都没有，或者出来的还是旧内容。这类问题通常几分钟就能解决。请从上往下依次尝试，恢复正常后即可停止。</p>
+
+<h2>1. 用菜单代替快捷键试一次</h2>
+<p>选中一段文字，在菜单栏中选择<strong>编辑 → 拷贝</strong>，然后在别处选择<strong>编辑 → 粘贴</strong>。</p>
+<ul>
+  <li><strong>可以粘贴</strong>：剪贴板没有问题，问题出在键盘。请看第 2 步。</li>
+  <li><strong>不能粘贴</strong>：请看第 3 步。</li>
+</ul>
+
+<h2>2. 检查 ⌘ 键</h2>
+<ul>
+  <li>Mac 上的复制是 <kbd>⌘C</kbd>，不是 <kbd>Ctrl + C</kbd>。外接 Windows 键盘时，<kbd>Windows</kbd> 键就是 <kbd>⌘</kbd>。</li>
+  <li>打开<strong>系统设置 → 键盘 → 键盘快捷键…</strong>，选择<strong>修饰键</strong>。如果 Command 被改成了其他键，点按<strong>恢复默认</strong>。</li>
+</ul>
+
+<h2>3. 是某个应用的问题，还是整台 Mac 的问题？</h2>
+<p>打开“文本编辑”，输入几个字，在里面复制并粘贴。</p>
+<ul>
+  <li><strong>“文本编辑”正常</strong>：是另一个应用卡住了。按 <kbd>⌥⌘Esc</kbd>，选中该应用，点按<strong>强制退出</strong>，然后重新打开。请尽量先存储，未存储的内容会丢失。</li>
+  <li><strong>“文本编辑”也不行</strong>：请看第 4 步。</li>
+</ul>
+<div class="note"><p>有些网站和 PDF 文件会特意禁止复制。这种情况下，你的 Mac 并没有问题。</p></div>
+
+<h2>4. 重新启动剪贴板</h2>
+<p>macOS 中有一个名为 <code>pboard</code> 的进程负责复制和粘贴。它卡住时，将其退出即可，系统会自动重新启动它：</p>
+<ol>
+  <li>按 <kbd>⌘Space</kbd>，输入<strong>活动监视器</strong>，按 <kbd>Return</kbd>。</li>
+  <li>在右上角的搜索栏中输入 <code>pboard</code>。</li>
+  <li>选中 <code>pboard</code>，点按上方的 <strong>✕</strong> 按钮，再点按<strong>强制退出</strong>。</li>
+  <li>再次尝试复制和粘贴。</li>
+</ol>
+<p>剪贴板中现有的内容会丢失，如果还能粘贴，请先粘贴到别处。熟悉“终端”的话，输入 <code>killall pboard</code> 效果相同。</p>
+
+<h2>5. 退出会影响剪贴板的应用</h2>
+<p>剪贴板管理工具、文本扩展工具、远程桌面和虚拟机都可能影响剪贴板。请逐个退出并重新测试，如果你在用 <a href="{link_home}">Pastedex</a>，也请退出试试。退出哪个应用后恢复正常，就更新哪个应用。</p>
+
+<h2>6. 重新启动 Mac 并更新 macOS</h2>
+<p>打开左上角的苹果菜单，选择<strong>重新启动</strong>。如果问题反复出现，请打开<strong>系统设置 → 通用 → 软件更新</strong>，安装最新版本。</p>
+
+<h2>无法把文件复制到 U 盘</h2>
+<p>这是另一类问题，常见于在 Windows 上用过的 U 盘。Mac 可以读取 NTFS 格式的磁盘，但不能写入。在访达中选中 U 盘，按 <kbd>⌘I</kbd>，查看<strong>格式</strong>一栏即可确认。</p>
+<p>要在 Mac 和 Windows 上都能使用，请在“磁盘工具”中把它格式化为 <strong>ExFAT</strong>。</p>
+<div class="note"><p>格式化会<strong>清除 U 盘上的所有内容</strong>。请先把文件复制到别处。</p></div>
+
+<h2>无法从 iPhone 复制到 Mac</h2>
+<p>这需要用到通用剪贴板，它有自己的使用条件。请参阅<a href="{link_guides_copy_paste_iphone_to_mac}">如何从 iPhone 复制粘贴到 Mac</a>。</p>
+
+<h2>能复制，但需要的内容被覆盖了</h2>
+<p>这不是故障：Mac 剪贴板只能保存一项，新复制的会替换旧的。<a href="{link_home}">Pastedex</a> 这样的剪贴板管理工具会全部保留，按 <kbd>⇧⌘C</kbd> 就能找回，重新启动后也还在。它只会记住安装之后复制的内容。请参阅<a href="{link_guides_clipboard_history_mac}">如何查看剪贴板历史</a>。</p>

@@ -843,7 +843,11 @@ def render_article(page, article):
         items = "".join(f'<li><a href="#{i}">{esc(label)}</a></li>' for i, label in toc)
         toc_html = f'<aside class="toc"><h2>{esc(ui["on_this_page"])}</h2><ol>{items}</ol></aside>'
     related = ""
-    others = section_articles(page, section, article["key"])[:3] if section else []
+    others = []
+    if section:  # the next articles in order, starting over at the end, so that every article gets linked to
+        ordered = section_articles(page, section)
+        at = [a["key"] for a in ordered].index(article["key"])
+        others = (ordered[at + 1:] + ordered[:at])[:3]
     if others:
         related = f"""
     <section class="section soft">

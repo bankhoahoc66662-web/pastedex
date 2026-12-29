@@ -1,0 +1,57 @@
+<!--
+title: Mac không copy paste được: cách sửa từng bước
+description: MacBook bấm copy mà dán không ra, hoặc dán ra thứ cũ? Làm theo thứ tự từ dễ đến khó, kể cả khi không copy được vào USB hay từ iPhone sang.
+nav: Không copy paste được
+order: 4
+published: 2026-12-29
+updated: 2026-12-29
+-->
+<p>Bạn bấm <kbd>⌘C</kbd>, rồi <kbd>⌘V</kbd>, mà không ra gì, hoặc ra đúng thứ cũ. Thường chỉ mất vài phút để sửa. Hãy làm lần lượt từ trên xuống và dừng lại khi máy chạy đúng.</p>
+
+<h2>1. Thử bằng menu thay cho phím tắt</h2>
+<p>Bôi đen một đoạn chữ, chọn <strong>Sửa → Sao chép</strong> trên thanh menu, rồi <strong>Sửa → Dán</strong> ở chỗ khác.</p>
+<ul>
+  <li><strong>Dán được</strong>: bảng nhớ tạm vẫn tốt, lỗi nằm ở bàn phím. Xem bước 2.</li>
+  <li><strong>Không dán được</strong>: sang bước 3.</li>
+</ul>
+
+<h2>2. Kiểm tra phím ⌘</h2>
+<ul>
+  <li>Trên Mac, copy là <kbd>⌘C</kbd>, không phải <kbd>Ctrl + C</kbd>. Với bàn phím Windows cắm ngoài, phím <kbd>Windows</kbd> chính là <kbd>⌘</kbd>.</li>
+  <li>Mở <strong>Cài đặt hệ thống → Bàn phím → Phím tắt…</strong>, chọn <strong>Phím bổ trợ</strong>. Nếu phím Command đã bị đổi thành phím khác, bấm <strong>Khôi phục mặc định</strong>.</li>
+</ul>
+
+<h2>3. Xem lỗi ở một app hay ở cả máy</h2>
+<p>Mở TextEdit, gõ vài chữ rồi thử copy và dán ngay trong đó.</p>
+<ul>
+  <li><strong>TextEdit chạy tốt</strong>: lỗi nằm ở app kia. Bấm <kbd>⌥⌘Esc</kbd>, chọn app, bấm <strong>Bắt buộc thoát</strong> rồi mở lại. Nhớ lưu bài trước, vì những gì chưa lưu sẽ mất.</li>
+  <li><strong>TextEdit cũng lỗi</strong>: sang bước 4.</li>
+</ul>
+<div class="note"><p>Một số trang web và file PDF cố ý chặn copy. Trường hợp này máy bạn không hỏng gì cả.</p></div>
+
+<h2>4. Khởi động lại bảng nhớ tạm</h2>
+<p>macOS có một tiến trình tên là <code>pboard</code> lo việc copy và dán. Khi nó bị treo, chỉ cần tắt đi, máy sẽ tự mở lại:</p>
+<ol>
+  <li>Bấm <kbd>⌘Space</kbd>, gõ <strong>Giám sát hoạt động</strong> rồi bấm <kbd>Return</kbd>.</li>
+  <li>Gõ <code>pboard</code> vào ô tìm kiếm ở góc trên bên phải.</li>
+  <li>Chọn dòng <code>pboard</code>, bấm nút <strong>✕</strong> ở phía trên rồi bấm <strong>Bắt buộc thoát</strong>.</li>
+  <li>Thử copy và dán lại.</li>
+</ol>
+<p>Thứ đang nằm trong bảng nhớ tạm sẽ mất, nên hãy dán nó ra đâu đó trước nếu còn dán được. Quen dùng Terminal thì gõ <code>killall pboard</code> cũng cho kết quả như vậy.</p>
+
+<h2>5. Tắt thử các app can thiệp vào copy</h2>
+<p>App quản lý clipboard, app gõ tắt, app điều khiển máy từ xa và máy ảo đều có thể đụng tới bảng nhớ tạm. Hãy thoát từng app rồi thử lại, kể cả <a href="{link_home}">Pastedex</a> nếu bạn đang dùng. Tắt app nào mà hết lỗi thì cập nhật app đó.</p>
+
+<h2>6. Khởi động lại máy và cập nhật macOS</h2>
+<p>Bấm menu Apple ở góc trên bên trái, chọn <strong>Khởi động lại</strong>. Nếu lỗi hay lặp lại, vào <strong>Cài đặt hệ thống → Cài đặt chung → Cập nhật phần mềm</strong> và cài bản mới nhất.</p>
+
+<h2>Không copy được file vào USB</h2>
+<p>Đây là chuyện khác, và hay gặp với USB từng dùng trên Windows. Ổ định dạng NTFS thì Mac chỉ đọc được, không ghi vào được. Để kiểm tra, bấm vào USB trong Finder, bấm <kbd>⌘I</kbd> và xem dòng <strong>Định dạng</strong>.</p>
+<p>Muốn dùng trên cả Mac và Windows, ổ cần định dạng <strong>ExFAT</strong>. Bạn đổi được trong app Tiện ích ổ đĩa.</p>
+<div class="note"><p>Đổi định dạng sẽ <strong>xóa sạch</strong> mọi thứ trên USB. Hãy chép dữ liệu ra chỗ khác trước.</p></div>
+
+<h2>Không copy được từ iPhone sang Mac</h2>
+<p>Việc này dùng Bảng nhớ tạm chung và có những điều kiện riêng. Xem <a href="{link_guides_copy_paste_iphone_to_mac}">cách copy từ iPhone sang MacBook</a>.</p>
+
+<h2>Copy được, nhưng lỡ đè mất thứ cũ</h2>
+<p>Đây không phải lỗi: bảng nhớ tạm của Mac chỉ giữ một mục, copy cái mới là mất cái cũ. App lưu lịch sử copy như <a href="{link_home}">Pastedex</a> giữ lại tất cả, nên bạn bấm <kbd>⇧⌘C</kbd> là lấy lại được, kể cả sau khi khởi động lại máy. App chỉ nhớ những gì bạn copy từ lúc cài trở đi. Xem <a href="{link_guides_clipboard_history_mac}">cách xem lại những gì đã copy</a>.</p>

@@ -1,0 +1,57 @@
+<!--
+title: Copy and paste not working on Mac? Fix it step by step
+description: Copy does nothing, or your Mac pastes the old thing? Try these fixes in order, from a quick check to restarting the clipboard itself.
+nav: Copy and paste not working
+order: 4
+published: 2026-12-29
+updated: 2026-12-29
+-->
+<p>You press <kbd>⌘C</kbd>, then <kbd>⌘V</kbd>, and nothing happens, or the old text comes out. This usually takes a few minutes to fix. Work down the list and stop when it works again.</p>
+
+<h2>1. Try the menu instead of the keys</h2>
+<p>Select some text, choose <strong>Edit → Copy</strong> in the menu bar, then <strong>Edit → Paste</strong> somewhere else.</p>
+<ul>
+  <li><strong>It works</strong>: the clipboard is fine and the problem is the keyboard. Go to step 2.</li>
+  <li><strong>It doesn't</strong>: go to step 3.</li>
+</ul>
+
+<h2>2. Check the ⌘ key</h2>
+<ul>
+  <li>On a Mac, Copy is <kbd>⌘C</kbd>, not <kbd>Ctrl + C</kbd>. On a Windows keyboard, the <kbd>Windows</kbd> key is <kbd>⌘</kbd>.</li>
+  <li>Open <strong>System Settings → Keyboard → Keyboard Shortcuts…</strong> and choose <strong>Modifier Keys</strong>. If Command was changed to another key, click <strong>Restore Defaults</strong>.</li>
+</ul>
+
+<h2>3. Is it one app, or the whole Mac?</h2>
+<p>Open TextEdit, type a few words, and copy and paste them there.</p>
+<ul>
+  <li><strong>TextEdit works</strong>: the other app is stuck. Press <kbd>⌥⌘Esc</kbd>, select the app, click <strong>Force Quit</strong> and open it again. Save first if you can, because unsaved work is lost.</li>
+  <li><strong>TextEdit fails too</strong>: go to step 4.</li>
+</ul>
+<div class="note"><p>Some websites and PDF files block copying on purpose. In that case nothing is wrong with your Mac.</p></div>
+
+<h2>4. Restart the clipboard</h2>
+<p>A process called <code>pboard</code> handles copy and paste in macOS. When it gets stuck, quit it and macOS starts it again:</p>
+<ol>
+  <li>Press <kbd>⌘Space</kbd>, type <strong>Activity Monitor</strong> and press <kbd>Return</kbd>.</li>
+  <li>Type <code>pboard</code> in the search field at the top right.</li>
+  <li>Select <code>pboard</code>, click the <strong>✕</strong> button at the top, then click <strong>Force Quit</strong>.</li>
+  <li>Try to copy and paste again.</li>
+</ol>
+<p>Whatever is on the clipboard is lost, so paste it somewhere first if you still can. If you are comfortable with Terminal, <code>killall pboard</code> does the same thing.</p>
+
+<h2>5. Quit apps that touch the clipboard</h2>
+<p>Clipboard managers, text expanders, remote desktop apps and virtual machines can all interfere with the clipboard. Quit them one at a time and test again, including <a href="{link_home}">Pastedex</a> if you use it. If the problem goes away, update the app you just quit.</p>
+
+<h2>6. Restart your Mac and update macOS</h2>
+<p>Open the Apple menu at the top left and choose <strong>Restart</strong>. If the problem keeps coming back, open <strong>System Settings → General → Software Update</strong> and install the latest version.</p>
+
+<h2>Can't copy files to a USB drive</h2>
+<p>This is a different problem, common with drives that were used on Windows. A Mac can read drives formatted as NTFS, but not write to them. To check, select the drive in Finder, press <kbd>⌘I</kbd> and look at <strong>Format</strong>.</p>
+<p>To use a drive on both Mac and Windows, format it as <strong>ExFAT</strong> in Disk Utility.</p>
+<div class="note"><p>Formatting <strong>erases everything</strong> on the drive. Copy your files somewhere else first.</p></div>
+
+<h2>Can't copy from iPhone to Mac</h2>
+<p>That uses Universal Clipboard, which has its own requirements. See <a href="{link_guides_copy_paste_iphone_to_mac}">how to copy and paste from iPhone to Mac</a>.</p>
+
+<h2>Copying works, but you replaced something you needed</h2>
+<p>That isn't a fault: the Mac clipboard holds one item, so each copy replaces the last. A clipboard manager such as <a href="{link_home}">Pastedex</a> keeps them all. Press <kbd>⇧⌘C</kbd> to get one back, even after a restart. It only remembers what you copy after you install it. See <a href="{link_guides_clipboard_history_mac}">how to see your clipboard history</a>.</p>
